@@ -263,6 +263,13 @@ function guardImg(img, hideEl, entry) {
     if (entry) entry._loadState = "ok";
   });
   img.addEventListener("error", function () {
+    /* one retry for a transient network hiccup (e.g. a 503) before hiding a real sprite */
+    if (!img._retried && img.src.indexOf("data:") !== 0) {
+      img._retried = true;
+      var again = img.src;
+      setTimeout(function () { img.src = again + (again.indexOf("?") === -1 ? "?" : "&") + "r=1"; }, 800);
+      return;
+    }
     if (entry) entry._loadState = "dead";
     if (hideEl) hideEl.style.display = "none";
     img.style.display = "none";
