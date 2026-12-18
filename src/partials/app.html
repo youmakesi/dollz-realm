@@ -1,0 +1,166 @@
+<div id="dollzApp">
+  <header class="masthead">
+    <h1>THE DOLLZ <span class="realm">REALM</span></h1>
+    <p>Drag-and-drop pixel doll maker &middot; est. 2000 &middot; powered by dap.js &middot; no snap locks, just you and the pixels</p>
+    <div class="badge-row">
+      <span class="badge yellow">602 RECOVERED SPRITES</span>
+      <span class="badge cyan">DAP.JS TOUCH ENGINE</span>
+      <span class="badge lilac">1PX NUDGE</span>
+      <span class="badge">PNG EXPORT</span>
+    </div>
+    <div class="masthead-actions">
+      <button type="button" class="retro-btn primary" id="openHistoryBtn">&#9733; History &amp; Sunnie&rsquo;s Hand-Drawn Dolls (29)</button>
+      <button type="button" class="retro-btn" id="layoutToggleBtn" title="Switch between side-by-side and stacked layout">Layout: Side-by-Side</button>
+    </div>
+  </header>
+
+  <div id="workspaceGrid" class="layout-side">
+    <!-- ============ ASSEMBLY STAGE ============ -->
+    <section id="stageSection" aria-label="Assembly stage">
+      <div class="stage-bar">
+        <span class="stage-title">&#9733; ASSEMBLY STAGE</span>
+        <span class="swatches" role="group" aria-label="Backdrop">
+          <span class="sw-label">Backdrop:</span>
+          <button type="button" class="swatch sw-white active" data-bg="white" title="White backdrop" aria-label="White backdrop"></button>
+          <button type="button" class="swatch sw-checker" data-bg="checker" title="Checkerboard transparency" aria-label="Checkerboard transparency"></button>
+          <button type="button" class="swatch sw-bedroom" data-bg="bedroom" title="Bedroom" aria-label="Bedroom backdrop"></button>
+          <button type="button" class="swatch sw-locker" data-bg="locker" title="Locker room" aria-label="Locker room backdrop"></button>
+        </span>
+        <span class="spacer"></span>
+        <button type="button" class="retro-btn" id="zoomOutBtn" title="Zoom out" aria-label="Zoom out">&#8722;</button>
+        <span class="zoom-label" id="zoomLabelEl">100%</span>
+        <button type="button" class="retro-btn" id="zoomInBtn" title="Zoom in" aria-label="Zoom in">+</button>
+        <button type="button" class="retro-btn" id="zoomFitBtn" title="Fit stage to width">Fit</button>
+        <button type="button" class="retro-btn" id="fullscreenBtn" title="Full screen stage">&#9974; Full</button>
+      </div>
+
+      <div id="stageViewportWrap">
+        <div id="stageSizer">
+          <div id="stageInner" tabindex="0" aria-label="Doll assembly stage. Click a sprite to select it, arrow keys nudge by one pixel.">
+            <div id="emptyHint">Drag a part onto the stage,<br>or tap a part in the bin to place it here.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="control-bar">
+        <div id="selectedInfoEl" aria-live="polite">Nothing selected &middot; tap or click a sprite on the stage</div>
+        <span class="control-caption">Nudge 1px</span>
+        <div class="nudge-pad" role="group" aria-label="Nudge selected sprite by one pixel">
+          <span></span><button type="button" id="nudgeUpBtn" title="Nudge up 1px (Arrow Up)" aria-label="Nudge up one pixel">&#9650;</button><span></span>
+          <button type="button" id="nudgeLeftBtn" title="Nudge left 1px (Arrow Left)" aria-label="Nudge left one pixel">&#9664;</button>
+          <button type="button" id="nudgeCenterBtn" class="nudge-center" title="Center selected horizontally" aria-label="Center selected horizontally">CTR</button>
+          <button type="button" id="nudgeRightBtn" title="Nudge right 1px (Arrow Right)" aria-label="Nudge right one pixel">&#9654;</button>
+          <span></span><button type="button" id="nudgeDownBtn" title="Nudge down 1px (Arrow Down)" aria-label="Nudge down one pixel">&#9660;</button><span></span>
+        </div>
+        <span class="control-group">
+          <span class="control-caption">Layer</span>
+          <button type="button" class="retro-btn" id="bringFwdBtn" title="Bring forward one layer">Forward</button>
+          <button type="button" class="retro-btn" id="sendBackBtn" title="Send backward one layer">Back</button>
+          <button type="button" class="retro-btn" id="gatherBtn" title="Bring the selected group (or the whole doll) to the stage center">&#9733; Gather</button>
+        </span>
+        <span class="control-group">
+          <button type="button" class="retro-btn danger" id="removeBtn" title="Remove selected (Delete key)">Remove</button>
+          <button type="button" class="retro-btn danger" id="clearBtn" title="Remove every sprite from the stage">Clear</button>
+          <button type="button" class="retro-btn" id="undoBtn" title="Undo last removal or clear" disabled>Undo</button>
+        </span>
+      </div>
+
+      <div class="control-bar">
+        <span class="control-group">
+          <button type="button" class="retro-btn primary" id="exportBtn" title="Download the stage as a transparent PNG">&#11015; Export PNG</button>
+          <button type="button" class="retro-btn" id="screenshotBtn" title="Save a screenshot of the stage with backdrop">&#11015; Screenshot</button>
+          <button type="button" class="retro-btn primary" id="aiRealizeBtn" hidden title="Send a screenshot to Perchance AI to write a prompt and paint a realized version of your doll">&#9733; AI Realize</button>
+          <button type="button" class="retro-btn" id="dressBtn" title="Place the starter doll, perfectly aligned">&#9733; Starter Doll</button>
+          <button type="button" class="retro-btn" id="surpriseBtn" title="Random aligned outfit">Surprise</button>
+        </span>
+        <span class="spacer" style="flex:1 1 auto"></span>
+        <span id="layerCountEl" style="font-size:12px;font-weight:bold;">0 sprites on stage</span>
+      </div>
+
+      <div id="aiPanelEl" hidden style="padding:8px 10px 10px;border-top:2px solid #331425;background:#fff7fb;">
+        <div style="font-weight:bold;font-size:13px;">&#9733; AI Realized Version (Family-Safe Filtered) <span id="aiStatusEl" style="font-weight:normal;font-size:12px;"></span></div>
+        <textarea class="manifest-out" id="aiPromptEl" style="height:84px;margin-top:4px;" placeholder="Press AI Realize and a family-safe prompt describing your doll will appear here."></textarea>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:2px;">
+          <button type="button" class="retro-btn primary" id="aiGenerateBtn">Paint It</button>
+          <a id="aiDownloadLink" href="#" download="dollz-realized.png" class="retro-btn" style="text-decoration:none;display:none;">Download Realized PNG</a>
+          <small>Prompts are automatically filtered for modest, family-safe attire before generation.</small>
+        </div>
+        <img id="aiResultImg" alt="AI realized version of your doll" style="display:none;max-width:100%;height:auto;margin-top:8px;border:3px solid #331425;background:#fff;">
+      </div>
+    </section>
+
+    <!-- ============ PART BINS ============ -->
+    <main class="bins-panel" id="binsPanel">
+      <nav class="tabs-bar" id="tabsBar" aria-label="Sprite categories">
+        <button type="button" class="tab-btn active" data-filter="all">All</button>
+        <button type="button" class="tab-btn" data-filter="bases">Bases</button>
+        <button type="button" class="tab-btn" data-filter="heads">Heads</button>
+        <button type="button" class="tab-btn" data-filter="hair">Hair</button>
+        <button type="button" class="tab-btn" data-filter="tops">Tops</button>
+        <button type="button" class="tab-btn" data-filter="bottoms">Bottoms</button>
+        <button type="button" class="tab-btn" data-filter="shoes">Shoes</button>
+        <button type="button" class="tab-btn" data-filter="props">Props</button>
+        <button type="button" class="tab-btn" data-filter="gallery">Gallery</button>
+      </nav>
+      <div id="binsCtn"></div>
+    </main>
+  </div>
+
+  <details class="tools-drawer">
+    <summary>&#9733; How to Play, Sprite Slicer &amp; Dead-Link Cleaner</summary>
+    <section class="info-panel" style="margin-top:8px;border:0;box-shadow:none;padding:4px 0;">
+      <h2>How to play, 2000s style</h2>
+      <ul>
+        <li><b>Drag</b> any part straight from the bins onto the stage, or simply <b>tap / click</b> a part to place it. On phones, swipe vertically to scroll the bin smoothly, or pull sideways / hold briefly to drag a piece onto the stage.</li>
+        <li><b>Tap or click a sprite</b> on the stage to select it &mdash; it pops to the front. Use the <b>arrow buttons</b> or <span class="kbd">Arrow Keys</span> to nudge 1 pixel (<span class="kbd">Shift</span> = 10px).</li>
+        <li><b>Double-tap / double-click</b> a sprite to gather the doll at center and drag it together. <span class="kbd">Shift</span>+click builds a group, and <span class="kbd">Delete</span> removes the selected sprite.</li>
+        <li><b>Export PNG</b> flattens every layer in order into a transparent PNG downloaded to your device.</li>
+      </ul>
+      <h2>Dead-link cleaner</h2>
+      <p>
+        <button type="button" class="retro-btn primary" id="cleanManifestBtn">Build Clean Manifest</button>
+        <button type="button" class="retro-btn" id="downloadManifestBtn" disabled>Download JSON</button>
+        <span id="manifestStatsEl" style="font-weight:bold;font-size:12px;">Not checked yet.</span>
+      </p>
+      <textarea class="manifest-out" id="cleanManifestOutEl" readonly placeholder="Your cleaned manifest JSON will appear here after you build it."></textarea>
+      <h2>Slice a surviving full-body doll</h2>
+      <p>Choose a finished doll GIF or PNG to slice locally in your browser into separate base, head, hair, top, bottom, and shoes layers. <b>Your image never leaves your device.</b></p>
+      <p>
+        <input type="file" id="sliceFileInput" accept="image/gif,image/png,image/webp,image/jpeg">
+        <button type="button" class="retro-btn" id="sliceBtn" disabled>Slice Into Layers</button>
+        <span id="sliceStatusEl" style="font-weight:bold;font-size:12px;">Choose a doll image first.</span>
+      </p>
+    </section>
+  </details>
+
+  <p class="footer-note">
+    <b>Dedicated to Kellie &ldquo;Sunnie&rdquo; Hatley (North Carolina)</b> &mdash; the OG dollz maker behind the original The Dollz Realm. Gone but not forgotten.<br>
+    Created by Shane (&ldquo;Shane The Pain&rdquo;) &amp; Kellie &ldquo;Sunnie&rdquo; Hatley &middot;
+    <a href="https://thedollzrealm.blogspot.com/" target="_blank" rel="noopener">The Dollz Realm Blog</a> &middot;
+    <a href="https://www.blossom.nu/pages/dollmakers/mini/" target="_blank" rel="noopener">Blossom mini dollmaker</a> &middot;
+    original 2002 layouts via the <a href="https://web.archive.org/web/20020606083302/http://thedollzrealm.com/" target="_blank" rel="noopener">Wayback Machine</a> &middot;
+    sister project <a href="https://perchance.org/klk-pawz" target="_blank" rel="noopener">KLK Pawz</a>
+  </p>
+</div>
+
+<!-- ============ HISTORY & SUNNIE'S HAND-DRAWN DOLLS MODAL ============ -->
+<div id="historyModal" class="history-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="historyModalTitle">
+  <div class="history-modal">
+    <div class="history-modal-head">
+      <h2 id="historyModalTitle">&#9733; Where The Dollz Realm Came From</h2>
+      <button type="button" class="retro-btn" id="closeHistoryBtn" aria-label="Close history modal">&#10005; Close</button>
+    </div>
+    <div class="history-modal-body">
+      <p><b>The Dollz Realm</b> began around <b>2000</b>, created by <b>Shane (&ldquo;Shane The Pain&rdquo;)</b> alongside his sister <b>Kellie &ldquo;Sunnie&rdquo; Hatley</b> from <b>North Carolina</b>. In the early days of the web, it was one of the original drag-and-drop pixel Dollz sites &mdash; home to hand-drawn pixel dolls, a full dollmaker, and a mini dollmaker that other Dollz sites of that era credited and shared.</p>
+      <p>Back then, every doll piece was drawn pixel by pixel and placed freeform on the page with no snap locks. Over the years, pieces of the original 2002 Dollmaker2 Girls and Guys makers were preserved through Wayback Machine captures, alongside curated pieces from Blossom&rsquo;s mini dollmaker and Sunnie&rsquo;s own hand-drawn dolls archived on <a href="https://thedollzrealm.blogspot.com/" target="_blank" rel="noopener">thedollzrealm.blogspot.com</a>.</p>
+      <p>Today, The Dollz Realm is revived with <b>dap.js (&ldquo;Drag A Prop, Drop A Prop&rdquo;)</b> so dragging pixel parts feels crisp and instant under your thumb on modern phones, just like the old-school days.</p>
+      <div class="history-quote">
+        <b>In memory of Kellie &ldquo;Sunnie&rdquo; Hatley (North Carolina)</b> &mdash; OG Dollz Maker, gone but not forgotten. Below are all <b>29 hand-drawn dolls</b> from her archive on The Dollz Realm blog. Tap any doll to place it straight onto the stage.
+      </div>
+      <div id="sunnieGalleryGrid" class="sunnie-gallery-grid" aria-label="Kellie Sunnie Hatley hand-drawn dolls"></div>
+    </div>
+  </div>
+</div>
+
+<div id="dragGhost" aria-hidden="true"><img id="dragGhostImg" class="pixelated" alt=""></div>
+<div id="toastEl" role="status"></div>
