@@ -1019,6 +1019,28 @@ if (HAS_PERCHANCE_AI) {
   $("aiPanelEl").hidden = true;
 }
 
+var aiOverlayEl = null, aiOverlayMsgEl = null;
+function ensureAiOverlay() {
+  if (aiOverlayEl) return aiOverlayEl;
+  var ov = document.createElement("div");
+  ov.id = "aiLoadingOverlay";
+  ov.style.cssText = "position:absolute;inset:0;z-index:999;display:none;align-items:center;justify-content:center;background:rgba(20,8,24,0.55);pointer-events:auto;";
+  var msg = document.createElement("div");
+  msg.id = "aiLoadingMsg";
+  msg.style.cssText = "background:#fff7fb;border:3px solid #331425;color:#331425;font-weight:bold;font-size:15px;padding:10px 16px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,0.35);text-align:center;max-width:80%;";
+  ov.appendChild(msg);
+  stageInnerEl.appendChild(ov);
+  aiOverlayEl = ov; aiOverlayMsgEl = msg;
+  return ov;
+}
+function showAiOverlay(msg) {
+  var ov = ensureAiOverlay();
+  aiOverlayMsgEl.textContent = msg;
+  ov.style.display = "flex";
+}
+function hideAiOverlay() {
+  if (aiOverlayEl) aiOverlayEl.style.display = "none";
+}
 async function aiPaintFromPrompt() {
   if (!HAS_PERCHANCE_AI) {
     toast("AI Realize is only available inside Perchance.");
@@ -1039,6 +1061,7 @@ async function aiPaintFromPrompt() {
   aiBusy = true;
   $("aiGenerateBtn").disabled = true;
   setAiStatus("Painting the realized version", true);
+  showAiOverlay("AI Realizing your doll... please wait.");
   try {
     var result = await root.generateImage({
       prompt: safeRes.text,
@@ -1059,6 +1082,7 @@ async function aiPaintFromPrompt() {
     toast("AI painting failed — check your connection and retry");
     return null;
   } finally {
+    hideAiOverlay();
     aiBusy = false;
     $("aiGenerateBtn").disabled = false;
   }
@@ -1077,6 +1101,7 @@ async function aiRealizeDoll() {
     return;
   }
   setAiStatus(backdropKind === "custom" && aiBackdropScene ? "Reading your doll and her AI background" : "Reading your doll", true);
+  showAiOverlay("AI Realizing your doll... please wait.");
   try {
     /* with a backdrop on the canvas, the prompt writer sees the doll IN that setting
        (screenshot incl. backdrop) instead of a transparent cutout — so the realized
@@ -1104,6 +1129,8 @@ async function aiRealizeDoll() {
     setAiStatus("The prompt reader hit a snag — press AI Realize to retry.");
     toast("AI realize failed — check your connection and retry");
     if (window.console) console.error(err);
+  } finally {
+    hideAiOverlay();
   }
 }
 $("aiRealizeBtn").addEventListener("click", function () { aiRealizeDoll(); });
@@ -1266,11 +1293,12 @@ async function aiMakeBackground() {
   bgBusy = true;
   $("bgMakeBtn").disabled = true;
   setBgStatus("Painting your AI background…", true);
+  showAiOverlay("Generating empty background... please wait.");
   try {
     var result = await root.generateImage({
-      prompt: safeRes.text + ". Empty background scene only — no people, no characters, no text.",
+      prompt: "empty uninhabited background scene only, scenery and environment only, no people, no dolls, no characters: " + safeRes.text + ". Empty uninhabited scenery only, no people, no dolls, no characters, no text.",
       resolution: $("bgSizeEl").value || "512x768",
-      negativePrompt: ((window.DollzSafety && window.DollzSafety.NEGATIVE_PROMPT) || "nude, naked, nsfw, explicit, blurry, low quality, watermark, text") + ", people, person, character, doll, portrait, face"
+      negativePrompt: ((window.DollzSafety && window.DollzSafety.NEGATIVE_PROMPT) || "nude, naked, nsfw, explicit, blurry, low quality, watermark, text") + ", people, person, human, girl, boy, woman, man, anime character, doll, avatar, portrait, face, body, silhouette, mannequin"
     });
     customBackdropUrl = result.dataUrl;
     aiBackdropScene = safeRes.text;
@@ -1288,6 +1316,7 @@ async function aiMakeBackground() {
     setBgStatus("AI background hit a snag — press Make AI Background to retry.");
     if (window.console) console.error(err);
   } finally {
+    hideAiOverlay();
     bgBusy = false;
     $("bgMakeBtn").disabled = false;
   }
@@ -1295,6 +1324,29 @@ async function aiMakeBackground() {
 $("bgMakeBtn").addEventListener("click", function () { aiMakeBackground(); });
 var aiBgMakerRow = $("aiBgMakerRow");
 if (aiBgMakerRow && !HAS_PERCHANCE_AI) aiBgMakerRow.hidden = true;
+
+/* ---- keep prompt inputs visible above the mobile keyboard ---- */
+document.querySelectorAll('#dollzApp input[type="text"], #dollzApp textarea').forEach(function (inp) {
+  inp.style.scrollMarginBottom = "160px";
+  inp.addEventListener("focus", function () {
+    var el = inp;
+    setTimeout(function () {
+      if (document.activeElement === el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }, 300);
+  });
+});
+if (window.visualViewport && window.visualViewport.addEventListener) {
+  var lastRecenterAt = 0;
+  window.visualViewport.addEventListener("resize", function () {
+    var el = document.activeElement;
+    if (el && el.matches && el.matches('#dollzApp input[type="text"], #dollzApp textarea')) {
+      var now = Date.now();
+      if (now - lastRecenterAt < 150) return;
+      lastRecenterAt = now;
+      el.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  });
+}
 
 /* ---------------- add external sprites at runtime ---------------- */
 function addExternalSprite(opts) {
@@ -1503,7 +1555,7 @@ $("sliceBtn").addEventListener("click", function () {
 
 /* ---------------- recovered sprite pack (optional, hosted next to this page) ---------------- */
 var ASSET_BASE = (typeof window.DOLLZ_REALM_BASE === "string") ? window.DOLLZ_REALM_BASE : "";
-var MANIFEST_VERSION = "20261218h";
+var MANIFEST_VERSION = "20261218i";
 (function () { var b = $("realmBannerImg"); if (b) b.src = assetUrl("assets/dollz-realm-banner.gif"); })();
 function assetUrl(p) {
   if (!p) return "";
