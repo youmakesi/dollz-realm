@@ -17,9 +17,9 @@
     }
   ],
   "counts": {
-    "total": 602,
+    "total": 594,
     "byCategory": {
-      "bases": 47,
+      "bases": 39,
       "heads": 61,
       "hair": 0,
       "tops": 90,
@@ -29,10 +29,7 @@
       "gallery": 39
     },
     "bySource": {
-      "handdrawn": 29,
-      "dm2": 363,
-      "blossom": 200,
-      "blossomsample": 10
+      "unknown": 594
     }
   },
   "sprites": {
@@ -101,66 +98,12 @@
         "dispScale": 2
       },
       {
-        "id": "rec-blossom-mbody10",
-        "cat": "bases",
-        "name": "mbody10",
-        "src": "sprites/blossom-mini/body/mbody10.gif",
-        "w": 42,
-        "h": 73,
-        "dispScale": 2
-      },
-      {
         "id": "rec-blossom-mbody11",
         "cat": "bases",
         "name": "mbody11",
         "src": "sprites/blossom-mini/body/mbody11.gif",
         "w": 43,
         "h": 72,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-blossom-mbody12",
-        "cat": "bases",
-        "name": "mbody12",
-        "src": "sprites/blossom-mini/body/mbody12.gif",
-        "w": 19,
-        "h": 31,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-blossom-mbody13",
-        "cat": "bases",
-        "name": "mbody13",
-        "src": "sprites/blossom-mini/body/mbody13.gif",
-        "w": 19,
-        "h": 31,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-blossom-mbody14",
-        "cat": "bases",
-        "name": "mbody14",
-        "src": "sprites/blossom-mini/body/mbody14.gif",
-        "w": 19,
-        "h": 30,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-blossom-mbody15",
-        "cat": "bases",
-        "name": "mbody15",
-        "src": "sprites/blossom-mini/body/mbody15.gif",
-        "w": 25,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-blossom-mbody16",
-        "cat": "bases",
-        "name": "mbody16",
-        "src": "sprites/blossom-mini/body/mbody16.gif",
-        "w": 26,
-        "h": 30,
         "dispScale": 2
       },
       {
@@ -422,24 +365,6 @@
         "src": "sprites/blossom-mini/body/mbody7.gif",
         "w": 42,
         "h": 73,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-blossom-mbody8",
-        "cat": "bases",
-        "name": "mbody8",
-        "src": "sprites/blossom-mini/body/mbody8.gif",
-        "w": 42,
-        "h": 73,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-blossom-mbody9",
-        "cat": "bases",
-        "name": "mbody9",
-        "src": "sprites/blossom-mini/body/mbody9.gif",
-        "w": 43,
-        "h": 74,
         "dispScale": 2
       },
       {
