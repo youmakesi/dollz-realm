@@ -168,3 +168,11 @@ The AI can't produce an image from a naked base, so:
 - The 350 never-crawled Dollmaker2 files can't be recovered from Wayback.
 - 283→82: Props now also holds the 40 Blossom accessories; that's intended.
 - Ambiguous classifications listed above could be re-checked by eye.
+
+
+## Update — version 20261218f (2026-12-18)
+- Default doll lined up: HeadK y36->40, GirlsTop1 y106->110, GirlsPantsA y150->148 (shirt meets pants, no skin gap). Her signature props now load lined up on her: Hair Bow (236,28), Heart Necklace (238,98), Star Bag (272,160) hanging at her hand. Coordinates verified on the live doll via DollzRealm API screenshots.
+- Surprise: built-in props snap to fitted anchors (FITTED_PROP_ANCHORS); recovered props land near her instead of anywhere on stage.
+- AI panel: style preset buttons (Classic, Watercolor, Anime Poster, 3D Vinyl Doll, Y2K Magazine, Dreamy Pastel) + free-text custom style box. Style words append to the prompt at Paint time and go through the family-safe filter; the textarea prompt itself is no longer overwritten by the sanitized text.
+- Background Maker (in AI panel): describe a scene, pick Portrait/Wide/Square, Make Background paints it with generateImage (people excluded, safety-filtered). Use as Stage Backdrop sets it behind the doll (also included in Screenshot downloads via custom paintBackdrop branch); Download Background saves the PNG. Picking a built-in swatch clears it. Transparent Export PNG unchanged.
+- Files changed vs e: src/boot.js, src/dollz-app.js, src/partials/app.html, index.html; loader bumped to ?v=20261218f. Push these four, re-paste the loader, done.

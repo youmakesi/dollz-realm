@@ -74,10 +74,40 @@
         <div style="font-weight:bold;font-size:13px;">&#9733; AI Realized Version (Family-Safe Filtered) <span id="aiStatusEl" style="font-weight:normal;font-size:12px;"></span></div>
                 <div style="margin:6px 0 4px;padding:6px 8px;border:2px solid #c2186b;background:#ffeef7;font-size:12px;font-weight:bold;color:#8e1e5a;">&#9888; Dress her first: the AI can't produce an image from a naked body — add tops, bottoms, shoes or props from the bins (or press Starter Doll) before AI Realize.</div>
 <textarea class="manifest-out" id="aiPromptEl" style="height:84px;margin-top:4px;" placeholder="Press AI Realize and a family-safe prompt describing your doll will appear here."></textarea>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:6px;">
+          <span style="font-size:12px;font-weight:bold;">&#9733; Style:</span>
+          <button type="button" class="retro-btn ai-style-btn" data-style="">Classic</button>
+          <button type="button" class="retro-btn ai-style-btn" data-style="soft watercolor storybook illustration, gentle pastel colors, dreamy lighting">Watercolor</button>
+          <button type="button" class="retro-btn ai-style-btn" data-style="vibrant anime poster art, clean linework, cel shading, glossy finish">Anime Poster</button>
+          <button type="button" class="retro-btn ai-style-btn" data-style="polished 3D render of a collectible vinyl doll figurine, cute toy-like, studio lighting">3D Vinyl Doll</button>
+          <button type="button" class="retro-btn ai-style-btn" data-style="2000s teen magazine photo shoot, direct flash photography, glossy print look">Y2K Magazine</button>
+          <button type="button" class="retro-btn ai-style-btn" data-style="dreamy pastel dreamscape, sparkles, soft glow, fairytale atmosphere">Dreamy Pastel</button>
+        </div>
+        <div style="margin-top:4px;">
+          <input id="aiCustomStyleEl" type="text" placeholder="…or type your own style (e.g. neon cyberpunk alley at night)" style="width:100%;max-width:440px;padding:5px 7px;border:2px solid #331425;font:inherit;font-size:13px;">
+        </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:2px;">
           <button type="button" class="retro-btn primary" id="aiGenerateBtn">Paint It</button>
           <a id="aiDownloadLink" href="#" download="dollz-realized.png" class="retro-btn" style="text-decoration:none;display:none;">Download Realized PNG</a>
           <small>Prompts are automatically filtered for modest, family-safe attire before generation.</small>
+        </div>
+        <div style="margin-top:10px;border-top:2px dashed #c2186b;padding-top:8px;">
+          <div style="font-weight:bold;font-size:13px;">&#9733; Background Maker <span id="bgStatusEl" style="font-weight:normal;font-size:12px;"></span></div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px;">
+            <input id="bgPromptEl" type="text" placeholder="Describe a background… (e.g. pink bedroom with a vanity and posters)" style="flex:1 1 220px;max-width:340px;padding:5px 7px;border:2px solid #331425;font:inherit;font-size:13px;">
+            <select id="bgSizeEl" style="padding:4px 6px;border:2px solid #331425;font:inherit;font-size:13px;">
+              <option value="512x768">Portrait (doll)</option>
+              <option value="768x512">Wide room</option>
+              <option value="768x768">Square</option>
+            </select>
+            <button type="button" class="retro-btn primary" id="bgMakeBtn">Make Background</button>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px;">
+            <a id="bgApplyBtn" href="#" class="retro-btn" style="text-decoration:none;display:none;">Use as Stage Backdrop</a>
+            <a id="bgDownloadLink" href="#" download="dollz-background.png" class="retro-btn" style="text-decoration:none;display:none;">Download Background</a>
+          </div>
+          <img id="bgResultImg" alt="AI made background" style="display:none;max-width:100%;height:auto;margin-top:6px;border:3px solid #331425;background:#fff;">
+          <small>Your background description is sent to Perchance&rsquo;s image AI to paint it. &ldquo;Use as Stage Backdrop&rdquo; puts it behind your doll — Screenshot downloads include it; transparent PNG Export stays see-through. Picking a built-in backdrop swatch removes it.</small>
         </div>
         <img id="aiResultImg" alt="AI realized version of your doll" style="display:none;max-width:100%;height:auto;margin-top:8px;border:3px solid #331425;background:#fff;">
       </div>
