@@ -1,15 +1,8 @@
 <div id="dollzApp">
   <header class="masthead">
-    <h1>THE DOLLZ <span class="realm">REALM</span></h1>
-    <p>Drag-and-drop pixel doll maker &middot; est. 2000 &middot; powered by dap.js &middot; no snap locks, just you and the pixels</p>
-    <div class="badge-row">
-      <span class="badge yellow">602 RECOVERED SPRITES</span>
-      <span class="badge cyan">DAP.JS TOUCH ENGINE</span>
-      <span class="badge lilac">1PX NUDGE</span>
-      <span class="badge">PNG EXPORT</span>
-    </div>
+    <img id="realmBannerImg" class="realm-banner" src="assets/dollz-realm-banner.gif" width="280" height="105" alt="The Dollz Realm">
     <div class="masthead-actions">
-      <button type="button" class="retro-btn primary" id="openHistoryBtn">&#9733; History &amp; Sunnie&rsquo;s Hand-Drawn Dolls (29)</button>
+      <button type="button" class="retro-btn" id="openHistoryBtn">&#9733; History &amp; Sunnie&rsquo;s Hand-Drawn Dolls (29)</button>
       <button type="button" class="retro-btn" id="layoutToggleBtn" title="Switch between side-by-side and stacked layout">Layout: Side-by-Side</button>
     </div>
   </header>
@@ -92,10 +85,9 @@
     <!-- ============ PART BINS ============ -->
     <main class="bins-panel" id="binsPanel">
       <nav class="tabs-bar" id="tabsBar" aria-label="Sprite categories">
-        <button type="button" class="tab-btn active" data-filter="all">All</button>
-        <button type="button" class="tab-btn" data-filter="bases">Bases</button>
+        <button type="button" class="tab-btn" data-filter="all">All</button>
+        <button type="button" class="tab-btn active" data-filter="bases">Bases</button>
         <button type="button" class="tab-btn" data-filter="heads">Heads</button>
-        <button type="button" class="tab-btn" data-filter="hair">Hair</button>
         <button type="button" class="tab-btn" data-filter="tops">Tops</button>
         <button type="button" class="tab-btn" data-filter="bottoms">Bottoms</button>
         <button type="button" class="tab-btn" data-filter="shoes">Shoes</button>

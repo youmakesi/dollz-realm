@@ -219,10 +219,7 @@ registerSprite("prop-dragon", "props", "Baby Dragon", makePropDragon());
    hides the element immediately, so dead hotlinks never show icons.
    ===================================================================== */
 var SPRITE_MANIFEST = { bases: [], heads: [], hair: [], tops: [], bottoms: [], shoes: [], props: [], gallery: [] };
-Object.keys(ENTRY_BY_ID).forEach(function (id) {
-  var e = ENTRY_BY_ID[id];
-  SPRITE_MANIFEST[e.cat].push(e);
-});
+/* Built-in placeholder props are no longer added to the bins: the real recovered sprites fill them. */
 function pushManifestSprite(entry) {
   if (!SPRITE_MANIFEST[entry.cat]) SPRITE_MANIFEST[entry.cat] = [];
   SPRITE_MANIFEST[entry.cat].push(entry);
@@ -638,9 +635,8 @@ function renderBins() {
     section.className = "bin-section";
     section.setAttribute("data-cat", cat.key);
     var h = document.createElement("h2"); h.textContent = cat.title;
-    var blurb = document.createElement("p"); blurb.className = "bin-blurb"; blurb.textContent = cat.blurb;
     var grid = document.createElement("div"); grid.className = "bin-grid";
-    section.appendChild(h); section.appendChild(blurb); section.appendChild(grid);
+    section.appendChild(h); section.appendChild(grid);
     ctn.appendChild(section);
     binSections[cat.key] = section;
 
@@ -654,14 +650,12 @@ function renderBins() {
       card.setAttribute("title", "Drag onto the stage, or tap / click to place");
       var thumb = document.createElement("div"); thumb.className = "thumb-box";
       var img = document.createElement("img");
-      img.src = entry.src; img.alt = entry.name; img.draggable = false; img.loading = "lazy";
+      img.src = entry.src; img.alt = entry.name; img.draggable = false; img.loading = "eager"; img.decoding = "async";
       img.className = "pixelated";
       guardImg(img, card, entry); /* dead links hide the whole card */
       thumb.appendChild(img);
-      var nm = document.createElement("span"); nm.className = "item-name"; nm.textContent = entry.name;
-      var sz = document.createElement("span"); sz.className = "item-size";
-      sz.textContent = entry.w + "×" + entry.h + " px";
-      card.appendChild(thumb); card.appendChild(nm); card.appendChild(sz);
+      card.title = entry.name + " — drag onto the stage, or tap / click to place";
+      card.appendChild(thumb);
       grid.appendChild(card);
       if (entry.src.indexOf("data:") === 0) loadAlpha(entry); /* external alpha loads lazily on placement */
       dapBin.bindCard(card, entry);
@@ -674,15 +668,12 @@ function renderBins() {
         }
       });
     });
-    if (!(SPRITE_MANIFEST[cat.key] || []).length) {
-      var none = document.createElement("p");
-      none.className = "bin-blurb";
-      none.textContent = "No hair pieces in the recovered pack — hairdos live among the Props and Gallery pieces for now.";
-      grid.appendChild(none);
-    }
+    if (!(SPRITE_MANIFEST[cat.key] || []).length) section.hidden = true;
   });
   updateTabCounts();
+  applyTabFilterCurrentSafe();
 }
+function applyTabFilterCurrentSafe() { if (typeof applyTabFilterCurrent === "function") applyTabFilterCurrent(); }
 function updateTabCounts() {
   document.querySelectorAll(".tab-btn").forEach(function (btn) {
     var f = btn.getAttribute("data-filter");
@@ -816,7 +807,8 @@ $("dressBtn").addEventListener("click", function () {
 });
 $("surpriseBtn").addEventListener("click", function () {
   if (!dressRecovered()) { toast("Recovered doll pack still loading — try again in a moment"); return; }
-  var e = ENTRY_BY_ID[pickRandom(["prop-bow", "prop-shades", "prop-teddy", "prop-bag", "prop-wand", "prop-catears", "prop-necklace", "prop-dragon"])];
+  var pool = SPRITE_MANIFEST.props || [];
+  var e = pool.length ? pickRandom(pool) : null;
   if (e) addPlaced(e, 60 + Math.floor(Math.random() * 300), 40 + Math.floor(Math.random() * 180), false);
   selectPlaced(null, false);
   toast("A surprise look! Export it before it gets away");
@@ -1276,13 +1268,15 @@ $("sliceBtn").addEventListener("click", function () {
 
 /* ---------------- recovered sprite pack (optional, hosted next to this page) ---------------- */
 var ASSET_BASE = (typeof window.DOLLZ_REALM_BASE === "string") ? window.DOLLZ_REALM_BASE : "";
+var MANIFEST_VERSION = "20261218c";
+(function () { var b = $("realmBannerImg"); if (b) b.src = assetUrl("assets/dollz-realm-banner.gif"); })();
 function assetUrl(p) {
   if (!p) return "";
   if (/^(https?:|data:|blob:)/i.test(p)) return p;
   return ASSET_BASE + p.replace(/^src\/sprites\//, "sprites/");
 }
 function loadRecoveredManifest() {
-  return fetch(assetUrl("sprites/manifest.json")).then(function (r) {
+  return fetch(assetUrl("sprites/manifest.json") + "?v=" + MANIFEST_VERSION, { cache: "no-cache" }).then(function (r) {
     if (!r.ok) throw new Error("no recovered pack");
     return r.json();
   }).then(function (data) {
@@ -1406,7 +1400,7 @@ window.DollzRealm = {
       var img = document.createElement("img");
       img.src = entry.src;
       img.alt = entry.name + " by Kellie Sunnie Hatley";
-      img.loading = "lazy";
+      img.loading = "eager"; img.decoding = "async";
       var lbl = document.createElement("span");
       lbl.textContent = entry.name;
       btn.appendChild(img);
