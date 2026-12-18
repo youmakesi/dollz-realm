@@ -779,11 +779,8 @@ document.addEventListener("fullscreenchange", function () { setTimeout(fitZoom, 
 document.querySelectorAll(".swatch").forEach(function (btn) {
   btn.addEventListener("click", function () {
     document.querySelectorAll(".swatch").forEach(function (b) { b.classList.toggle("active", b === btn); });
-    stageInnerEl.classList.remove("bg-checker", "bg-bedroom", "bg-locker");
-    customBackdropUrl = null; customBackdropImg = null;
-    stageInnerEl.style.backgroundImage = "";
-    var bg = btn.getAttribute("data-bg");
-    if (bg !== "white") stageInnerEl.classList.add("bg-" + bg);
+    document.querySelectorAll(".bg-scene-btn").forEach(function (b) { b.classList.remove("ai-active"); b.style.background = ""; b.style.color = ""; });
+    setBackdrop(btn.getAttribute("data-bg") || "white");
   });
 });
 
@@ -923,15 +920,13 @@ $("exportBtn").addEventListener("click", function () { exportDollPNG(true); });
 
 /* ---------------- stage screenshot (exactly as seen, backdrop included) ---------------- */
 function currentBackdrop() {
-  if (customBackdropUrl) return "custom";
-  if (stageInnerEl.classList.contains("bg-checker")) return "checker";
-  if (stageInnerEl.classList.contains("bg-bedroom")) return "bedroom";
-  if (stageInnerEl.classList.contains("bg-locker")) return "locker";
-  return "white";
+  return backdropKind;
 }
 function paintBackdrop(ctx, S) {
   var W = STAGE_W * S, H = STAGE_H * S, kind = currentBackdrop();
-  if (kind === "checker") {
+  if (isSceneKind(kind)) {
+    paintScene(ctx, W, H, kind, backdropColor);
+  } else if (kind === "checker") {
     var sq = 16 * S;
     for (var y = 0, row = 0; y < H; y += sq, row++)
       for (var x = (row % 2 ? -sq : 0); x < W; x += sq) {
@@ -962,11 +957,6 @@ function paintBackdrop(ctx, S) {
     ctx.fillStyle = "#8fcbb6";
     for (var lx = 52 * S; lx < W; lx += 56 * S) ctx.fillRect(lx, 0, 4 * S, H * 0.78);
     ctx.fillStyle = "#9aa0a6"; ctx.fillRect(0, H * 0.78, W, H * 0.22);
-  } else if (kind === "custom" && customBackdropImg && customBackdropImg.complete && customBackdropImg.naturalWidth) {
-    var iw = customBackdropImg.naturalWidth, ih = customBackdropImg.naturalHeight;
-    var sc = Math.max(W / iw, H / ih), dw = iw * sc, dh = ih * sc;
-    ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, W, H);
-    ctx.drawImage(customBackdropImg, (W - dw) / 2, (H - dh) / 2, dw, dh);
   } else {
     ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, W, H);
   }
@@ -1126,57 +1116,111 @@ document.querySelectorAll(".ai-style-btn").forEach(function (btn) {
   });
 });
 
-/* ---- Background Maker: paint a backdrop, set it behind your doll ---- */
-var customBackdropUrl = null, customBackdropImg = null, bgBusy = false;
-function setBgStatus(msg, working) {
-  var el = $("bgStatusEl");
-  if (el) { el.textContent = msg || ""; el.classList.toggle("ai-working", !!working); }
-}
-async function aiMakeBackground() {
-  if (!HAS_PERCHANCE_AI) { toast("Background Maker is only available inside Perchance."); return; }
-  if (bgBusy) return;
-  var raw = $("bgPromptEl").value.trim();
-  if (!raw) { toast("Describe a background first — a room, a beach, a stage…"); return; }
-  var safeRes = window.DollzSafety
-    ? window.DollzSafety.sanitizePrompt(raw, { attire: true })
-    : { text: raw, changed: false };
-  bgBusy = true;
-  $("bgMakeBtn").disabled = true;
-  setBgStatus("Painting your background…", true);
-  try {
-    var result = await root.generateImage({
-      prompt: safeRes.text + ". Empty background scene only — no people, no characters, no text.",
-      resolution: $("bgSizeEl").value || "512x768",
-      negativePrompt: ((window.DollzSafety && window.DollzSafety.NEGATIVE_PROMPT) || "nude, naked, nsfw, explicit, blurry, low quality, watermark, text") + ", people, person, character, doll, portrait, face"
-    });
-    customBackdropUrl = result.dataUrl;
-    customBackdropImg = new Image();
-    customBackdropImg.src = result.dataUrl;
-    var img = $("bgResultImg");
-    img.src = result.dataUrl; img.style.display = "block";
-    var dl = $("bgDownloadLink");
-    dl.href = result.dataUrl; dl.style.display = "inline-block";
-    $("bgApplyBtn").style.display = "inline-block";
-    setBgStatus("Love it? Press Use as Stage Backdrop — or make another.");
-  } catch (err) {
-    setBgStatus("Background painting hit a snag — press Make Background to retry.");
-    if (window.console) console.error(err);
-  } finally {
-    bgBusy = false;
-    $("bgMakeBtn").disabled = false;
+/* ---- Backdrop Studio: pure 2D canvas scenes behind the doll (no AI, no network) ---- */
+var backdropKind = "white", backdropColor = "#ffc2dd", backdropCanvasEl = null;
+var SCENE_KINDS = { sunset: 1, stars: 1, dots: 1, grid: 1, rainbow: 1, scanlines: 1, solid: 1 };
+function isSceneKind(k) { return !!SCENE_KINDS[k]; }
+function paintScene(ctx, W, H, kind, color) {
+  var u = H / 340, i, x, y;
+  if (kind === "sunset") {
+    var g = ctx.createLinearGradient(0, 0, 0, H);
+    g.addColorStop(0, "#3a1c71"); g.addColorStop(0.5, "#d76d77"); g.addColorStop(1, "#ffaf7b");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#ffd23e";
+    ctx.beginPath(); ctx.arc(W * 0.5, H * 0.66, 30 * u, 0, Math.PI * 2); ctx.fill();
+  } else if (kind === "stars") {
+    ctx.fillStyle = "#101631"; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#e8ecff";
+    for (i = 0; i < 90; i++) {
+      var rx = Math.abs(Math.sin(i * 12.9898) * 43758.5453) % 1;
+      var ry = Math.abs(Math.sin(i * 78.233) * 12543.123) % 1;
+      var rr = Math.abs(Math.sin(i * 3.7) * 9876.5) % 1;
+      var sz = (1 + rr * 2) * u;
+      ctx.fillRect(rx * W, ry * H * 0.78, sz, sz);
+    }
+    ctx.fillStyle = "#f4f1de";
+    ctx.beginPath(); ctx.arc(W * 0.82, H * 0.2, 16 * u, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = "#101631";
+    ctx.beginPath(); ctx.arc(W * 0.82 + 10 * u, H * 0.17, 13 * u, 0, Math.PI * 2); ctx.fill();
+  } else if (kind === "dots") {
+    ctx.fillStyle = "#ffe3f1"; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "#ff8fb5";
+    var sp = 34 * u, row;
+    for (y = sp / 2, row = 0; y < H + sp; y += sp, row++) {
+      for (x = (row % 2 ? sp / 2 : 0) + sp / 2; x < W + sp; x += sp) {
+        ctx.beginPath(); ctx.arc(x, y, 7 * u, 0, Math.PI * 2); ctx.fill();
+      }
+    }
+  } else if (kind === "grid") {
+    ctx.fillStyle = "#e8f6ff"; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = "#7fb8d8"; ctx.lineWidth = Math.max(1, 1.5 * u);
+    var gp = Math.max(8, H / 10);
+    ctx.beginPath();
+    for (x = gp; x < W; x += gp) { ctx.moveTo(x, 0); ctx.lineTo(x, H); }
+    for (y = gp; y < H; y += gp) { ctx.moveTo(0, y); ctx.lineTo(W, y); }
+    ctx.stroke();
+  } else if (kind === "rainbow") {
+    var pal = ["#ff5fa2", "#ff9e4f", "#ffd23e", "#7ed321", "#4fc3f7", "#9b6bff"];
+    var bh = H / 12;
+    for (i = 0; i < 12; i++) { ctx.fillStyle = pal[i % pal.length]; ctx.fillRect(0, i * bh, W, bh + 1); }
+  } else if (kind === "scanlines") {
+    ctx.fillStyle = "#2b2f3a"; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = "rgba(0,0,0,0.35)";
+    for (y = 0; y < H; y += 6 * u) ctx.fillRect(0, y, W, 2 * u);
+  } else {
+    ctx.fillStyle = color || "#ffc2dd"; ctx.fillRect(0, 0, W, H);
   }
 }
-$("bgMakeBtn").addEventListener("click", function () { aiMakeBackground(); });
-$("bgApplyBtn").addEventListener("click", function (ev) {
-  ev.preventDefault();
-  if (!customBackdropUrl) return;
-  stageInnerEl.style.backgroundImage = "url(" + customBackdropUrl + ")";
-  stageInnerEl.style.backgroundSize = "cover";
-  stageInnerEl.style.backgroundPosition = "center";
+function ensureBackdropCanvas() {
+  if (backdropCanvasEl) return backdropCanvasEl;
+  var cv = document.createElement("canvas");
+  cv.width = STAGE_W; cv.height = STAGE_H;
+  cv.id = "stageBackdropCanvas";
+  cv.hidden = true;
+  cv.style.cssText = "position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;";
+  stageInnerEl.insertBefore(cv, stageInnerEl.firstChild);
+  var hint = $("emptyHint");
+  if (hint) { hint.style.position = "relative"; hint.style.zIndex = "3"; }
+  backdropCanvasEl = cv;
+  return cv;
+}
+function setBackdrop(kind) {
+  backdropKind = kind;
   stageInnerEl.classList.remove("bg-checker", "bg-bedroom", "bg-locker");
+  if (kind === "checker" || kind === "bedroom" || kind === "locker") stageInnerEl.classList.add("bg-" + kind);
+  var cv = ensureBackdropCanvas();
+  if (isSceneKind(kind)) {
+    cv.hidden = false;
+    var c = cv.getContext("2d");
+    c.clearRect(0, 0, STAGE_W, STAGE_H);
+    paintScene(c, STAGE_W, STAGE_H, kind, backdropColor);
+  } else {
+    cv.hidden = true;
+  }
+}
+function clearBackdropButtons() {
   document.querySelectorAll(".swatch").forEach(function (b) { b.classList.remove("active"); });
-  toast("Custom background set — Screenshot downloads include it");
+  document.querySelectorAll(".bg-scene-btn").forEach(function (b) {
+    b.classList.remove("ai-active"); b.style.background = ""; b.style.color = "";
+  });
+}
+document.querySelectorAll(".bg-scene-btn").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    clearBackdropButtons();
+    btn.classList.add("ai-active");
+    btn.style.background = "#c2186b"; btn.style.color = "#ffffff";
+    setBackdrop(btn.getAttribute("data-kind") || "white");
+  });
 });
+var bgColorEl = $("bgColorEl");
+if (bgColorEl) {
+  bgColorEl.addEventListener("input", function () {
+    backdropColor = bgColorEl.value;
+    clearBackdropButtons();
+    setBackdrop("solid");
+  });
+}
+ensureBackdropCanvas();
 
 /* ---------------- add external sprites at runtime ---------------- */
 function addExternalSprite(opts) {
@@ -1385,7 +1429,7 @@ $("sliceBtn").addEventListener("click", function () {
 
 /* ---------------- recovered sprite pack (optional, hosted next to this page) ---------------- */
 var ASSET_BASE = (typeof window.DOLLZ_REALM_BASE === "string") ? window.DOLLZ_REALM_BASE : "";
-var MANIFEST_VERSION = "20261218f";
+var MANIFEST_VERSION = "20261218g";
 (function () { var b = $("realmBannerImg"); if (b) b.src = assetUrl("assets/dollz-realm-banner.gif"); })();
 function assetUrl(p) {
   if (!p) return "";

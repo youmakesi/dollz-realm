@@ -92,22 +92,21 @@
           <small>Prompts are automatically filtered for modest, family-safe attire before generation.</small>
         </div>
         <div style="margin-top:10px;border-top:2px dashed #c2186b;padding-top:8px;">
-          <div style="font-weight:bold;font-size:13px;">&#9733; Background Maker <span id="bgStatusEl" style="font-weight:normal;font-size:12px;"></span></div>
+          <div style="font-weight:bold;font-size:13px;">&#9733; Backdrop Studio (2D — drawn by the page, no AI!)</div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px;">
-            <input id="bgPromptEl" type="text" placeholder="Describe a background… (e.g. pink bedroom with a vanity and posters)" style="flex:1 1 220px;max-width:340px;padding:5px 7px;border:2px solid #331425;font:inherit;font-size:13px;">
-            <select id="bgSizeEl" style="padding:4px 6px;border:2px solid #331425;font:inherit;font-size:13px;">
-              <option value="512x768">Portrait (doll)</option>
-              <option value="768x512">Wide room</option>
-              <option value="768x768">Square</option>
-            </select>
-            <button type="button" class="retro-btn primary" id="bgMakeBtn">Make Background</button>
+            <span style="font-size:12px;font-weight:bold;">Scene:</span>
+            <button type="button" class="retro-btn bg-scene-btn" data-kind="sunset">Sunset</button>
+            <button type="button" class="retro-btn bg-scene-btn" data-kind="stars">Starfield</button>
+            <button type="button" class="retro-btn bg-scene-btn" data-kind="dots">Polka Dots</button>
+            <button type="button" class="retro-btn bg-scene-btn" data-kind="grid">Graph Grid</button>
+            <button type="button" class="retro-btn bg-scene-btn" data-kind="rainbow">Rainbow</button>
+            <button type="button" class="retro-btn bg-scene-btn" data-kind="scanlines">Scanlines</button>
           </div>
           <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:4px;">
-            <a id="bgApplyBtn" href="#" class="retro-btn" style="text-decoration:none;display:none;">Use as Stage Backdrop</a>
-            <a id="bgDownloadLink" href="#" download="dollz-background.png" class="retro-btn" style="text-decoration:none;display:none;">Download Background</a>
+            <label style="font-size:12px;font-weight:bold;">Wall color: <input type="color" id="bgColorEl" value="#ffc2dd" style="vertical-align:middle;width:44px;height:28px;padding:0;border:2px solid #331425;background:#fff;"></label>
+            <small>Pick a color for a solid wall, or choose a scene above. The built-in backdrop swatches on the stage bar work too.</small>
           </div>
-          <img id="bgResultImg" alt="AI made background" style="display:none;max-width:100%;height:auto;margin-top:6px;border:3px solid #331425;background:#fff;">
-          <small>Your background description is sent to Perchance&rsquo;s image AI to paint it. &ldquo;Use as Stage Backdrop&rdquo; puts it behind your doll — Screenshot downloads include it; transparent PNG Export stays see-through. Picking a built-in backdrop swatch removes it.</small>
+          <small>These backdrops are pure 2D canvas drawn by the page itself — no AI, no uploads, nothing leaves your browser, and they never block dragging. Screenshot downloads include the backdrop; transparent PNG Export stays see-through.</small>
         </div>
         <img id="aiResultImg" alt="AI realized version of your doll" style="display:none;max-width:100%;height:auto;margin-top:8px;border:3px solid #331425;background:#fff;">
       </div>
