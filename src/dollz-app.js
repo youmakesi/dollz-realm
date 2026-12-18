@@ -788,7 +788,7 @@ document.querySelectorAll(".swatch").forEach(function (btn) {
 /* The authentic 2002 default: recovered BodyB + HeadK + GirlsTop1 + GirlsPantsA, hand-aligned */
 /* fitted anchors for the built-in props on the default doll (stage px, verified live) */
 var FITTED_PROP_ANCHORS = {
-  "prop-bow": [236, 28], "prop-necklace": [238, 98], "prop-bag": [272, 160],
+  "prop-bow": [230, 27], "prop-necklace": [227, 90], "prop-bag": [230, 139],
   "prop-catears": [228, 30], "prop-shades": [232, 56], "prop-wand": [222, 126],
   "prop-teddy": [234, 140], "prop-dragon": [246, 226]
 };
@@ -809,12 +809,12 @@ function dressRecovered() {
   }
   place("rec-dm2-bodyb", 94);
   place("rec-dm2-headk", 40);
-  place("rec-dm2-girlstop1", 110);
-  place("rec-dm2-girlspantsa", 148);
-  /* her signature props, lined up on her */
-  addFittedProp("prop-bow", 236, 28);
-  addFittedProp("prop-necklace", 238, 98);
-  addFittedProp("prop-bag", 272, 160);
+  addFittedProp("rec-dm2-girlstop1", 243, 94);
+  addFittedProp("rec-dm2-girlspantsa", 245, 160);
+  /* her signature props, lined up on her (owner's exact HUD readings) */
+  addFittedProp("prop-bow", 230, 27);
+  addFittedProp("prop-necklace", 227, 90);
+  addFittedProp("prop-bag", 230, 139);
   selectedUid = placed.length ? placed[placed.length - 1].uid : null;
   applyLayers(); updateChrome();
   return true;
@@ -924,7 +924,12 @@ function currentBackdrop() {
 }
 function paintBackdrop(ctx, S) {
   var W = STAGE_W * S, H = STAGE_H * S, kind = currentBackdrop();
-  if (isSceneKind(kind)) {
+  if (kind === "custom" && customBackdropImg && customBackdropImg.complete && customBackdropImg.naturalWidth) {
+    var iw = customBackdropImg.naturalWidth, ih = customBackdropImg.naturalHeight;
+    var sc = Math.max(W / iw, H / ih), dw = iw * sc, dh = ih * sc;
+    ctx.fillStyle = "#ffffff"; ctx.fillRect(0, 0, W, H);
+    ctx.drawImage(customBackdropImg, (W - dw) / 2, (H - dh) / 2, dw, dh);
+  } else if (isSceneKind(kind)) {
     paintScene(ctx, W, H, kind, backdropColor);
   } else if (kind === "checker") {
     var sq = 16 * S;
@@ -1023,6 +1028,7 @@ async function aiPaintFromPrompt() {
   if (!rawPrompt) { toast("Write or generate a prompt first"); return null; }
   var styleText = aiStyleText();
   if (styleText) rawPrompt = rawPrompt + ", rendered as: " + styleText + ".";
+  if (backdropKind === "custom" && aiBackdropScene) rawPrompt = rawPrompt + ", in front of a background showing: " + aiBackdropScene + ".";
   var safeRes = window.DollzSafety
     ? window.DollzSafety.sanitizePrompt(rawPrompt, { attire: true })
     : { text: rawPrompt + ", fully clothed, modest attire", changed: false };
@@ -1070,13 +1076,20 @@ async function aiRealizeDoll() {
     toast("Add clothes or props first — the AI can't produce an image from a naked body. Drag on tops, bottoms or shoes from the bins, or press Starter Doll.");
     return;
   }
-  setAiStatus("Reading your doll", true);
+  setAiStatus(backdropKind === "custom" && aiBackdropScene ? "Reading your doll and her AI background" : "Reading your doll", true);
   try {
-    var blob = await exportDollPNG(false); /* transparent composite, layer order */
+    /* with a backdrop on the canvas, the prompt writer sees the doll IN that setting
+       (screenshot incl. backdrop) instead of a transparent cutout — so the realized
+       painting reuses the background already made at selection time, not a new one. */
+    var blob = backdropKind !== "white" ? await screenshotCanvas().then(canvasBlob) : await exportDollPNG(false);
     if (!blob) { setAiStatus("Nothing to realize yet."); return; }
+    var instructionText = "Look at this pixel-art doll assembled from layered sprites. Write ONE detailed text-to-image prompt that recreates this exact character as a realized, polished digital illustration: same hairstyle, face, outfit, colors, accessories and pose. Describe only what is visible in the image. Output only the prompt text, one paragraph, no markdown, no preamble.";
+    if (backdropKind === "custom" && aiBackdropScene) {
+      instructionText += " The doll is standing in front of a background showing: " + aiBackdropScene + ". Include that exact background setting in the realized illustration, behind the character.";
+    }
     var promptResult = await root.generateText({
       instruction: [
-        "Look at this pixel-art doll assembled from layered sprites. Write ONE detailed text-to-image prompt that recreates this exact character as a realized, polished digital illustration: same hairstyle, face, outfit, colors, accessories and pose. Describe only what is visible in the image. Output only the prompt text, one paragraph, no markdown, no preamble.",
+        instructionText,
         blob
       ],
       onChunk: function (data) { $("aiPromptEl").value = data.fullTextSoFar; }
@@ -1189,7 +1202,10 @@ function setBackdrop(kind) {
   stageInnerEl.classList.remove("bg-checker", "bg-bedroom", "bg-locker");
   if (kind === "checker" || kind === "bedroom" || kind === "locker") stageInnerEl.classList.add("bg-" + kind);
   var cv = ensureBackdropCanvas();
-  if (isSceneKind(kind)) {
+  if (kind === "custom" && customBackdropImg) {
+    cv.hidden = false;
+    drawCustomBackdrop();
+  } else if (isSceneKind(kind)) {
     cv.hidden = false;
     var c = cv.getContext("2d");
     c.clearRect(0, 0, STAGE_W, STAGE_H);
@@ -1221,6 +1237,64 @@ if (bgColorEl) {
   });
 }
 ensureBackdropCanvas();
+
+/* ---- AI Background Maker: paint a backdrop with Perchance AI, set it on the canvas ---- */
+var customBackdropUrl = null, customBackdropImg = null, bgBusy = false, aiBackdropScene = "";
+function drawCustomBackdrop() {
+  if (!backdropCanvasEl || !customBackdropImg) return;
+  var c = backdropCanvasEl.getContext("2d");
+  c.clearRect(0, 0, STAGE_W, STAGE_H);
+  if (customBackdropImg.complete && customBackdropImg.naturalWidth) {
+    var iw = customBackdropImg.naturalWidth, ih = customBackdropImg.naturalHeight;
+    var sc = Math.max(STAGE_W / iw, STAGE_H / ih), dw = iw * sc, dh = ih * sc;
+    c.fillStyle = "#ffffff"; c.fillRect(0, 0, STAGE_W, STAGE_H);
+    c.drawImage(customBackdropImg, (STAGE_W - dw) / 2, (STAGE_H - dh) / 2, dw, dh);
+  }
+}
+function setBgStatus(msg, working) {
+  var el = $("bgStatusEl");
+  if (el) { el.textContent = msg || ""; el.classList.toggle("ai-working", !!working); }
+}
+async function aiMakeBackground() {
+  if (!HAS_PERCHANCE_AI) { toast("AI Background Maker is only available inside Perchance."); return; }
+  if (bgBusy) return;
+  var raw = $("bgPromptEl").value.trim();
+  if (!raw) { toast("Describe a background first — a bedroom, a beach, a stage…"); return; }
+  var safeRes = window.DollzSafety
+    ? window.DollzSafety.sanitizePrompt(raw, { attire: true })
+    : { text: raw, changed: false };
+  bgBusy = true;
+  $("bgMakeBtn").disabled = true;
+  setBgStatus("Painting your AI background…", true);
+  try {
+    var result = await root.generateImage({
+      prompt: safeRes.text + ". Empty background scene only — no people, no characters, no text.",
+      resolution: $("bgSizeEl").value || "512x768",
+      negativePrompt: ((window.DollzSafety && window.DollzSafety.NEGATIVE_PROMPT) || "nude, naked, nsfw, explicit, blurry, low quality, watermark, text") + ", people, person, character, doll, portrait, face"
+    });
+    customBackdropUrl = result.dataUrl;
+    aiBackdropScene = safeRes.text;
+    customBackdropImg = new Image();
+    customBackdropImg.onload = function () { if (backdropKind === "custom") drawCustomBackdrop(); };
+    customBackdropImg.src = result.dataUrl;
+    var img = $("bgResultImg");
+    img.src = result.dataUrl; img.style.display = "block";
+    var dl = $("bgDownloadLink");
+    dl.href = result.dataUrl; dl.style.display = "inline-block";
+    clearBackdropButtons();
+    setBackdrop("custom");
+    setBgStatus("Set behind your doll on the canvas — tweak the description and make another, or pick a 2D scene above to switch back.");
+  } catch (err) {
+    setBgStatus("AI background hit a snag — press Make AI Background to retry.");
+    if (window.console) console.error(err);
+  } finally {
+    bgBusy = false;
+    $("bgMakeBtn").disabled = false;
+  }
+}
+$("bgMakeBtn").addEventListener("click", function () { aiMakeBackground(); });
+var aiBgMakerRow = $("aiBgMakerRow");
+if (aiBgMakerRow && !HAS_PERCHANCE_AI) aiBgMakerRow.hidden = true;
 
 /* ---------------- add external sprites at runtime ---------------- */
 function addExternalSprite(opts) {
@@ -1429,7 +1503,7 @@ $("sliceBtn").addEventListener("click", function () {
 
 /* ---------------- recovered sprite pack (optional, hosted next to this page) ---------------- */
 var ASSET_BASE = (typeof window.DOLLZ_REALM_BASE === "string") ? window.DOLLZ_REALM_BASE : "";
-var MANIFEST_VERSION = "20261218g";
+var MANIFEST_VERSION = "20261218h";
 (function () { var b = $("realmBannerImg"); if (b) b.src = assetUrl("assets/dollz-realm-banner.gif"); })();
 function assetUrl(p) {
   if (!p) return "";
