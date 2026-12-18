@@ -62,7 +62,7 @@
         <span class="control-group">
           <button type="button" class="retro-btn primary" id="exportBtn" title="Download the stage as a transparent PNG">&#11015; Export PNG</button>
           <button type="button" class="retro-btn" id="screenshotBtn" title="Save a screenshot of the stage with backdrop">&#11015; Screenshot</button>
-          <button type="button" class="retro-btn primary" id="aiRealizeBtn" hidden title="Send a screenshot to Perchance AI to write a prompt and paint a realized version of your doll">&#9733; AI Realize</button>
+          <button type="button" class="retro-btn primary" id="aiRealizeBtn" hidden title="Dress her first (tops/bottoms/shoes or props) — the AI cannot realize a naked base. Then send a screenshot to Perchance AI to write a prompt and paint a realized version of your doll">&#9733; AI Realize</button>
           <button type="button" class="retro-btn" id="dressBtn" title="Place the starter doll, perfectly aligned">&#9733; Starter Doll</button>
           <button type="button" class="retro-btn" id="surpriseBtn" title="Random aligned outfit">Surprise</button>
         </span>
@@ -72,7 +72,8 @@
 
       <div id="aiPanelEl" hidden style="padding:8px 10px 10px;border-top:2px solid #331425;background:#fff7fb;">
         <div style="font-weight:bold;font-size:13px;">&#9733; AI Realized Version (Family-Safe Filtered) <span id="aiStatusEl" style="font-weight:normal;font-size:12px;"></span></div>
-        <textarea class="manifest-out" id="aiPromptEl" style="height:84px;margin-top:4px;" placeholder="Press AI Realize and a family-safe prompt describing your doll will appear here."></textarea>
+                <div style="margin:6px 0 4px;padding:6px 8px;border:2px solid #c2186b;background:#ffeef7;font-size:12px;font-weight:bold;color:#8e1e5a;">&#9888; Dress her first: the AI can't produce an image from a naked body — add tops, bottoms, shoes or props from the bins (or press Starter Doll) before AI Realize.</div>
+<textarea class="manifest-out" id="aiPromptEl" style="height:84px;margin-top:4px;" placeholder="Press AI Realize and a family-safe prompt describing your doll will appear here."></textarea>
         <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:2px;">
           <button type="button" class="retro-btn primary" id="aiGenerateBtn">Paint It</button>
           <a id="aiDownloadLink" href="#" download="dollz-realized.png" class="retro-btn" style="text-decoration:none;display:none;">Download Realized PNG</a>

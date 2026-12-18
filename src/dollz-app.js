@@ -213,8 +213,8 @@ registerSprite("prop-dragon", "props", "Baby Dragon", makePropDragon());
    SPRITE_MANIFEST — the one place sprites are loaded from.
    Grouped by category. To wire in a real folder on your host, push
    entries like this into any category array (uncommented example):
-     SPRITE_MANIFEST.hair.push({ id:"hair-neon", cat:"hair",
-       name:"Neon Hair", src:"sprites/hair/neon.png", w:56, h:72 });
+     SPRITE_MANIFEST.props.push({ id:"prop-neon", cat:"props",
+        name:"Neon Prop", src:"sprites/props/neon.png", w:56, h:72 });
    Every <img> created from the manifest gets an onerror handler that
    hides the element immediately, so dead hotlinks never show icons.
    ===================================================================== */
@@ -230,11 +230,10 @@ function pushManifestSprite(entry) {
 var CATEGORIES = [
   { key: "bases",   title: "Bases",         blurb: "The doll underneath everything — drop one down first, then heads and clothes go on top." },
   { key: "heads",   title: "Heads & Faces", blurb: "Big expressive eyes, 2001 style. Heads sit right on the base neck." },
-  { key: "hair",    title: "Hair",          blurb: "No separate hair pieces survived in the recovered pack — look for hairdos among the Props and Recovered Gallery pieces, or slice your own with the doll slicer below." },
   { key: "tops",    title: "Tops & Torsos", blurb: "Tees, hoodies and crop tops. Sleeves cover the base arms." },
   { key: "bottoms", title: "Bottoms",       blurb: "Skirts and denim for the lower half." },
   { key: "shoes",   title: "Shoes",         blurb: "On the feet at the very bottom of the base frame." },
-  { key: "props",   title: "Props",         blurb: "Bows, shades, bags and bears. Scatter freely — no rules here." },
+  { key: "props",   title: "Props",         blurb: "Bows, shades, bags, wings, hats and pure hairstyle pieces (there is no separate Hair tab). Scatter freely — no rules here." },
   { key: "gallery", title: "Recovered Gallery Dolls", blurb: "Finished dolls recovered from the old Palace, Girls and HandDrawn folders. Drag one whole, or slice it into layers with the slicer below." }
 ];
 
@@ -1037,11 +1036,19 @@ async function aiPaintFromPrompt() {
     $("aiGenerateBtn").disabled = false;
   }
 }
+function dollIsDressed() {
+  return placed.some(function (p) { return p.entry.cat !== "bases" && p.entry.cat !== "heads"; });
+}
 async function aiRealizeDoll() {
   if (aiBusy) return;
   if (!placed.length) { toast("Place a doll on the stage first, then AI-realize her"); return; }
   var panel = $("aiPanelEl");
   panel.hidden = false;
+  if (!dollIsDressed()) {
+    setAiStatus("She's undressed — the AI can't realize a naked base.");
+    toast("Add clothes or props first — the AI can't produce an image from a naked body. Drag on tops, bottoms or shoes from the bins, or press Starter Doll.");
+    return;
+  }
   setAiStatus("Reading your doll", true);
   try {
     var blob = await exportDollPNG(false); /* transparent composite, layer order */
@@ -1223,7 +1230,7 @@ async function sliceDataURL(dataUrl, baseName) {
   var slices = [
     { cat: "bases",   label: "Sliced Base",    canvas: cropFrame(frame, 0, 0, 56, 72, [[6, 0, 44, 30], [10, 28, 36, 24], [8, 44, 40, 24], [10, 60, 36, 12]]) },
     { cat: "heads",   label: "Sliced Head",    canvas: cropFrame(frame, 0, 0, 56, 30) },
-    { cat: "hair",    label: "Sliced Hair",    canvas: cropFrame(frame, 0, 0, 56, 72, null, [28, 17, 11, 10]) },
+    { cat: "props",   label: "Sliced Hair",    canvas: cropFrame(frame, 0, 0, 56, 72, null, [28, 17, 11, 10]) },
     { cat: "tops",    label: "Sliced Top",     canvas: cropFrame(frame, 0, 28, 56, 24) },
     { cat: "bottoms", label: "Sliced Bottom",  canvas: cropFrame(frame, 0, 44, 56, 24) },
     { cat: "shoes",   label: "Sliced Shoes",   canvas: cropFrame(frame, 0, 60, 56, 12) }
@@ -1275,7 +1282,7 @@ $("sliceBtn").addEventListener("click", function () {
 
 /* ---------------- recovered sprite pack (optional, hosted next to this page) ---------------- */
 var ASSET_BASE = (typeof window.DOLLZ_REALM_BASE === "string") ? window.DOLLZ_REALM_BASE : "";
-var MANIFEST_VERSION = "20261218d";
+var MANIFEST_VERSION = "20261218e";
 (function () { var b = $("realmBannerImg"); if (b) b.src = assetUrl("assets/dollz-realm-banner.gif"); })();
 function assetUrl(p) {
   if (!p) return "";
@@ -1305,6 +1312,25 @@ function loadRecoveredManifest() {
     return added;
   }).catch(function () { return 0; /* single-file offline mode: built-in sprites only */ });
 }
+
+/* keep the phone tabs bar pinned exactly under the sticky stage */
+function syncStageStickVar() {
+  var parts = [
+    document.querySelector("#stageSection > .stage-bar"),
+    $("stageViewportWrap"),
+    document.querySelector("#stageViewportWrap + .control-bar")
+  ];
+  var h = 0;
+  parts.forEach(function (el) { if (el) h += el.offsetHeight; });
+  if (h) document.documentElement.style.setProperty("--stageStickH", h + "px");
+}
+if (window.ResizeObserver) {
+  [document.querySelector("#stageSection > .stage-bar"), $("stageViewportWrap"), document.querySelector("#stageViewportWrap + .control-bar")].forEach(function (el) {
+    if (el) new ResizeObserver(syncStageStickVar).observe(el);
+  });
+}
+window.addEventListener("resize", syncStageStickVar);
+syncStageStickVar();
 
 /* ---------------- init ---------------- */
 renderBins();

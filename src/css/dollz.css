@@ -560,3 +560,109 @@ body {
   #workspaceGrid.layout-side { grid-template-columns: minmax(0, 1fr) 112px; }
   #workspaceGrid.layout-side .bin-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* ---------- mobile comfort pass (2026-12-18): bigger targets, scrollable tabs, calmer sticky stage ---------- */
+.tabs-bar { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: thin; -webkit-overflow-scrolling: touch; }
+.tab-btn { flex: 0 0 auto; white-space: nowrap; }
+.bin-item, .retro-btn, .tab-btn, .nudge-pad button { -webkit-tap-highlight-color: transparent; }
+@media (pointer: coarse) {
+  .retro-btn, .tab-btn, .nudge-pad button { min-height: 44px; }
+  .nudge-pad button { min-width: 44px; font-size: 15px; }
+  .tab-btn { padding: 10px 14px; font-size: 13px; }
+  .retro-btn { padding: 10px 14px; font-size: 13px; }
+  textarea, input, select { font-size: 16px; }
+}
+@media (max-width: 760px) {
+  #stageViewportWrap { height: min(320px, 42vh); }
+  #workspaceGrid.layout-side .bin-item .item-name { font-size: 10px; }
+}
+
+/* ---------- phones: side-by-side with a pull-to-scroll Props column (2026-12-18) ---------- */
+#binsCtn { touch-action: pan-y; -webkit-overflow-scrolling: touch; }
+@media (max-width: 760px) {
+  #workspaceGrid.layout-side { grid-template-columns: minmax(0, 1fr) 172px; }
+  #workspaceGrid.layout-side #binsPanel { max-height: calc(100vh - 8px); max-height: calc(100dvh - 8px); }
+  #workspaceGrid.layout-side #binsCtn { touch-action: pan-y; overscroll-behavior: contain; }
+  #workspaceGrid.layout-side .bin-item { touch-action: pan-y; }
+  #workspaceGrid.layout-side .tabs-bar { flex: 0 0 auto; }
+  #workspaceGrid.layout-side .tab-btn { font-size: 12px; padding: 10px 12px; min-height: 44px; }
+  #workspaceGrid.layout-side .retro-btn { font-size: 12px; padding: 10px 12px; min-height: 44px; }
+  #workspaceGrid.layout-side .bin-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+  #workspaceGrid.layout-side .bin-item { padding: 4px; }
+  #workspaceGrid.layout-side .bin-item .thumb-box { height: 64px; }
+  #workspaceGrid.layout-side .bin-item img { max-height: 62px; }
+}
+@media (max-width: 380px) {
+  #workspaceGrid.layout-side { grid-template-columns: minmax(0, 1fr) 150px; }
+}
+
+/* tabs bar pinned & tall so it is never clipped under the pieces (2026-12-18) */
+#workspaceGrid.layout-side .tabs-bar {
+  position: sticky; top: 0; z-index: 8; flex: 0 0 auto; min-height: 44px;
+  background: #2b9b76; box-shadow: 0 2px 0 rgba(51,20,37,.35);
+}
+#workspaceGrid.layout-side #binsCtn { min-height: 0; }
+
+/* nudge pad tracks must match the 44px+ button targets or they overlap (2026-12-18) */
+.nudge-pad { grid-template-columns: repeat(3, 44px); grid-template-rows: repeat(3, 44px); gap: 6px; flex: 0 0 auto; }
+.nudge-pad .nudge-center { font-size: 11px; }
+.control-group { flex: 1 1 auto; min-width: 0; }
+@media (max-width: 760px) {
+  .nudge-pad { grid-template-columns: repeat(3, 48px); grid-template-rows: repeat(3, 48px); }
+}
+
+/* ---------- phone rework: stacked stage, pinned tabs, horizontal nudge strip (2026-12-18) ---------- */
+@media (max-width: 760px) {
+  #workspaceGrid.layout-side, #workspaceGrid.layout-stack { display: block; }
+  #workspaceGrid #stageSection {
+    position: sticky; top: 0; z-index: 40; background: #fff;
+    box-shadow: 0 3px 0 rgba(51,20,37,.35);
+  }
+  #workspaceGrid #stageViewportWrap { height: min(300px, 38vh); }
+  #workspaceGrid #binsPanel { position: static; max-height: none; overflow: visible; display: block; margin-top: 8px; }
+  #workspaceGrid #binsCtn { overflow: visible; min-height: 0; }
+  #workspaceGrid .tabs-bar {
+    position: sticky; top: var(--stageStickH, 480px); z-index: 35;
+    background: #2b9b76; box-shadow: 0 2px 0 rgba(51,20,37,.35); flex: none;
+  }
+  #workspaceGrid .bin-grid { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+  #workspaceGrid .bin-item .thumb-box { height: 76px; }
+  #workspaceGrid .bin-item img { max-height: 74px; }
+  #workspaceGrid .nudge-pad { display: flex; gap: 6px; align-items: center; flex: 0 0 auto; }
+  #workspaceGrid .nudge-pad span { display: none; }
+  #workspaceGrid .nudge-pad button { width: 48px; height: 48px; min-width: 48px; min-height: 48px; flex: 0 0 auto; }
+  #workspaceGrid .control-bar { gap: 6px; }
+  #workspaceGrid #selectedInfoEl { flex: 1 1 100%; font-size: 11px; }
+}
+
+/* phone rework v2: individual sticky stack (stage-bar / canvas / controls), tabs pinned below via --stageStickH */
+@media (max-width: 760px) {
+  #workspaceGrid #stageSection { display: contents; position: static; box-shadow: none; }
+  #workspaceGrid #stageSection:fullscreen { display: flex; }
+  #workspaceGrid .stage-bar {
+    position: sticky; top: 0; z-index: 42; height: 48px; min-height: 48px; overflow: hidden; flex-wrap: nowrap; align-items: center;
+    background: #eef5fb; border-bottom: 1px solid #9fc3a8;
+  }
+  #workspaceGrid #stageViewportWrap { position: sticky; top: 48px; z-index: 41; height: min(260px, 32vh); }
+  #workspaceGrid #stageViewportWrap + .control-bar {
+    position: sticky; top: calc(48px + min(260px, 32vh)); z-index: 40; background: #fff;
+  }
+  #workspaceGrid #selectedInfoEl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #workspaceGrid.layout-side .tabs-bar, #workspaceGrid.layout-stack .tabs-bar { top: var(--stageStickH, 500px); }
+}
+
+/* phone rework v3: one canvas height everywhere */
+@media (max-width: 760px) {
+  #workspaceGrid #stageViewportWrap { height: min(280px, 34vh); min-height: 0; }
+  #workspaceGrid #stageViewportWrap + .control-bar { top: calc(48px + min(280px, 34vh)); }
+}
+
+/* phone rework v4: out-specify the old layout-side panel caps */
+@media (max-width: 760px) {
+  #workspaceGrid.layout-side #binsPanel, #workspaceGrid.layout-stack #binsPanel {
+    position: static; max-height: none; overflow: visible; display: block;
+  }
+  #workspaceGrid.layout-side #binsCtn, #workspaceGrid.layout-stack #binsCtn {
+    overflow: visible; min-height: 0;
+  }
+}

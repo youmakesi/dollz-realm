@@ -2,7 +2,7 @@
    Used by both the GitHub Pages index.html and the one-line Perchance reverse loader. */
 (function () {
   "use strict";
-  var VERSION = "20261218d";
+  var VERSION = "20261218e";
   var PAGES_HOST = "youmakesi.github.io";
   var PAGES_PREFIX = "/dollz-realm/";
   var PAGES_URL = "https://youmakesi.github.io/dollz-realm/";

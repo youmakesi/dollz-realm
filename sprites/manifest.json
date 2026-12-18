@@ -1,6 +1,6 @@
 {
   "name": "The Dollz Realm — recovered sprite manifest",
-  "generatedAt": "2026-12-17T06:18:27.887Z",
+  "generatedAt": "2026-12-18T07:16:04.423Z",
   "note": "Surviving community sprites mirrored locally so the bins never break. Categories by source folder and filename; dimensions read from each GIF header.",
   "sources": [
     {
@@ -19,13 +19,13 @@
   "counts": {
     "total": 594,
     "byCategory": {
-      "bases": 39,
-      "heads": 61,
+      "bases": 43,
+      "heads": 137,
       "hair": 0,
-      "tops": 90,
-      "bottoms": 42,
-      "shoes": 40,
-      "props": 283,
+      "tops": 142,
+      "bottoms": 92,
+      "shoes": 59,
+      "props": 82,
       "gallery": 39
     },
     "bySource": {
@@ -383,6 +383,42 @@
         "src": "sprites/dollmaker2/NewBodyA.gif",
         "w": 29,
         "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon38",
+        "cat": "bases",
+        "name": "Cayon38",
+        "src": "sprites/dollmaker2/Cayon38.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi27",
+        "cat": "bases",
+        "name": "Chi27",
+        "src": "sprites/dollmaker2/Chi27.gif",
+        "w": 41,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia27",
+        "cat": "bases",
+        "name": "Delia27",
+        "src": "sprites/dollmaker2/Delia27.gif",
+        "w": 29,
+        "h": 37,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi104",
+        "cat": "bases",
+        "name": "Depi104",
+        "src": "sprites/dollmaker2/Depi104.gif",
+        "w": 32,
+        "h": 59,
         "dispScale": 2
       }
     ],
@@ -934,6 +970,690 @@
         "src": "sprites/blossom-mini/head/mh9.gif",
         "w": 32,
         "h": 31,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-ak7",
+        "cat": "heads",
+        "name": "AK7",
+        "src": "sprites/dollmaker2/AK7.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box10",
+        "cat": "heads",
+        "name": "Box10",
+        "src": "sprites/dollmaker2/Box10.gif",
+        "w": 34,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box14",
+        "cat": "heads",
+        "name": "Box14",
+        "src": "sprites/dollmaker2/Box14.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box16",
+        "cat": "heads",
+        "name": "Box16",
+        "src": "sprites/dollmaker2/Box16.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box33",
+        "cat": "heads",
+        "name": "Box33",
+        "src": "sprites/dollmaker2/Box33.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box34",
+        "cat": "heads",
+        "name": "Box34",
+        "src": "sprites/dollmaker2/Box34.gif",
+        "w": 32,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac12",
+        "cat": "heads",
+        "name": "Cac12",
+        "src": "sprites/dollmaker2/Cac12.gif",
+        "w": 36,
+        "h": 31,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac14",
+        "cat": "heads",
+        "name": "Cac14",
+        "src": "sprites/dollmaker2/Cac14.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac15",
+        "cat": "heads",
+        "name": "Cac15",
+        "src": "sprites/dollmaker2/Cac15.gif",
+        "w": 30,
+        "h": 43,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac25",
+        "cat": "heads",
+        "name": "Cac25",
+        "src": "sprites/dollmaker2/Cac25.gif",
+        "w": 25,
+        "h": 43,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac26",
+        "cat": "heads",
+        "name": "Cac26",
+        "src": "sprites/dollmaker2/Cac26.gif",
+        "w": 33,
+        "h": 31,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac32",
+        "cat": "heads",
+        "name": "Cac32",
+        "src": "sprites/dollmaker2/Cac32.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac35",
+        "cat": "heads",
+        "name": "Cac35",
+        "src": "sprites/dollmaker2/Cac35.gif",
+        "w": 31,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac43",
+        "cat": "heads",
+        "name": "Cac43",
+        "src": "sprites/dollmaker2/Cac43.gif",
+        "w": 28,
+        "h": 28,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac45",
+        "cat": "heads",
+        "name": "Cac45",
+        "src": "sprites/dollmaker2/Cac45.gif",
+        "w": 34,
+        "h": 37,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac52",
+        "cat": "heads",
+        "name": "Cac52",
+        "src": "sprites/dollmaker2/Cac52.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac6",
+        "cat": "heads",
+        "name": "Cac6",
+        "src": "sprites/dollmaker2/Cac6.gif",
+        "w": 29,
+        "h": 32,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon11",
+        "cat": "heads",
+        "name": "Cayon11",
+        "src": "sprites/dollmaker2/Cayon11.gif",
+        "w": 31,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon12",
+        "cat": "heads",
+        "name": "Cayon12",
+        "src": "sprites/dollmaker2/Cayon12.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon16",
+        "cat": "heads",
+        "name": "Cayon16",
+        "src": "sprites/dollmaker2/Cayon16.gif",
+        "w": 33,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon19",
+        "cat": "heads",
+        "name": "Cayon19",
+        "src": "sprites/dollmaker2/Cayon19.gif",
+        "w": 30,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon24",
+        "cat": "heads",
+        "name": "Cayon24",
+        "src": "sprites/dollmaker2/Cayon24.gif",
+        "w": 27,
+        "h": 42,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon25",
+        "cat": "heads",
+        "name": "Cayon25",
+        "src": "sprites/dollmaker2/Cayon25.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon29",
+        "cat": "heads",
+        "name": "Cayon29",
+        "src": "sprites/dollmaker2/Cayon29.gif",
+        "w": 32,
+        "h": 31,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon3",
+        "cat": "heads",
+        "name": "Cayon3",
+        "src": "sprites/dollmaker2/Cayon3.gif",
+        "w": 22,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon30",
+        "cat": "heads",
+        "name": "Cayon30",
+        "src": "sprites/dollmaker2/Cayon30.gif",
+        "w": 31,
+        "h": 33,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon31",
+        "cat": "heads",
+        "name": "Cayon31",
+        "src": "sprites/dollmaker2/Cayon31.gif",
+        "w": 31,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon36",
+        "cat": "heads",
+        "name": "Cayon36",
+        "src": "sprites/dollmaker2/Cayon36.gif",
+        "w": 35,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon4",
+        "cat": "heads",
+        "name": "Cayon4",
+        "src": "sprites/dollmaker2/Cayon4.gif",
+        "w": 28,
+        "h": 30,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi15",
+        "cat": "heads",
+        "name": "Chi15",
+        "src": "sprites/dollmaker2/Chi15.gif",
+        "w": 28,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi18",
+        "cat": "heads",
+        "name": "Chi18",
+        "src": "sprites/dollmaker2/Chi18.gif",
+        "w": 32,
+        "h": 32,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi19",
+        "cat": "heads",
+        "name": "Chi19",
+        "src": "sprites/dollmaker2/Chi19.gif",
+        "w": 29,
+        "h": 35,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi21",
+        "cat": "heads",
+        "name": "Chi21",
+        "src": "sprites/dollmaker2/Chi21.gif",
+        "w": 29,
+        "h": 30,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi22",
+        "cat": "heads",
+        "name": "Chi22",
+        "src": "sprites/dollmaker2/Chi22.gif",
+        "w": 33,
+        "h": 31,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi3",
+        "cat": "heads",
+        "name": "Chi3",
+        "src": "sprites/dollmaker2/Chi3.gif",
+        "w": 34,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi30",
+        "cat": "heads",
+        "name": "Chi30",
+        "src": "sprites/dollmaker2/Chi30.gif",
+        "w": 32,
+        "h": 32,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi34",
+        "cat": "heads",
+        "name": "Chi34",
+        "src": "sprites/dollmaker2/Chi34.gif",
+        "w": 44,
+        "h": 42,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi35",
+        "cat": "heads",
+        "name": "Chi35",
+        "src": "sprites/dollmaker2/Chi35.gif",
+        "w": 31,
+        "h": 31,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi36",
+        "cat": "heads",
+        "name": "Chi36",
+        "src": "sprites/dollmaker2/Chi36.gif",
+        "w": 32,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi42",
+        "cat": "heads",
+        "name": "Chi42",
+        "src": "sprites/dollmaker2/Chi42.gif",
+        "w": 33,
+        "h": 31,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi49",
+        "cat": "heads",
+        "name": "Chi49",
+        "src": "sprites/dollmaker2/Chi49.gif",
+        "w": 33,
+        "h": 39,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia13",
+        "cat": "heads",
+        "name": "Delia13",
+        "src": "sprites/dollmaker2/Delia13.gif",
+        "w": 34,
+        "h": 30,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia26",
+        "cat": "heads",
+        "name": "Delia26",
+        "src": "sprites/dollmaker2/Delia26.gif",
+        "w": 32,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia28",
+        "cat": "heads",
+        "name": "Delia28",
+        "src": "sprites/dollmaker2/Delia28.gif",
+        "w": 32,
+        "h": 30,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia38",
+        "cat": "heads",
+        "name": "Delia38",
+        "src": "sprites/dollmaker2/Delia38.gif",
+        "w": 27,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia4",
+        "cat": "heads",
+        "name": "Delia4",
+        "src": "sprites/dollmaker2/Delia4.gif",
+        "w": 30,
+        "h": 42,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi10",
+        "cat": "heads",
+        "name": "Depi10",
+        "src": "sprites/dollmaker2/Depi10.gif",
+        "w": 34,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi106",
+        "cat": "heads",
+        "name": "Depi106",
+        "src": "sprites/dollmaker2/Depi106.gif",
+        "w": 25,
+        "h": 42,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi107",
+        "cat": "heads",
+        "name": "Depi107",
+        "src": "sprites/dollmaker2/Depi107.gif",
+        "w": 26,
+        "h": 43,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi111",
+        "cat": "heads",
+        "name": "Depi111",
+        "src": "sprites/dollmaker2/Depi111.gif",
+        "w": 34,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi112",
+        "cat": "heads",
+        "name": "Depi112",
+        "src": "sprites/dollmaker2/Depi112.gif",
+        "w": 33,
+        "h": 36,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi12",
+        "cat": "heads",
+        "name": "Depi12",
+        "src": "sprites/dollmaker2/Depi12.gif",
+        "w": 34,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi13",
+        "cat": "heads",
+        "name": "Depi13",
+        "src": "sprites/dollmaker2/Depi13.gif",
+        "w": 35,
+        "h": 42,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi15",
+        "cat": "heads",
+        "name": "Depi15",
+        "src": "sprites/dollmaker2/Depi15.gif",
+        "w": 31,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi2",
+        "cat": "heads",
+        "name": "Depi2",
+        "src": "sprites/dollmaker2/Depi2.gif",
+        "w": 30,
+        "h": 39,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi20",
+        "cat": "heads",
+        "name": "Depi20",
+        "src": "sprites/dollmaker2/Depi20.gif",
+        "w": 30,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi22",
+        "cat": "heads",
+        "name": "Depi22",
+        "src": "sprites/dollmaker2/Depi22.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi23",
+        "cat": "heads",
+        "name": "Depi23",
+        "src": "sprites/dollmaker2/Depi23.gif",
+        "w": 34,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi26",
+        "cat": "heads",
+        "name": "Depi26",
+        "src": "sprites/dollmaker2/Depi26.gif",
+        "w": 28,
+        "h": 33,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi30",
+        "cat": "heads",
+        "name": "Depi30",
+        "src": "sprites/dollmaker2/Depi30.gif",
+        "w": 25,
+        "h": 42,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi32",
+        "cat": "heads",
+        "name": "Depi32",
+        "src": "sprites/dollmaker2/Depi32.gif",
+        "w": 30,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi36",
+        "cat": "heads",
+        "name": "Depi36",
+        "src": "sprites/dollmaker2/Depi36.gif",
+        "w": 25,
+        "h": 39,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi45",
+        "cat": "heads",
+        "name": "Depi45",
+        "src": "sprites/dollmaker2/Depi45.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi49",
+        "cat": "heads",
+        "name": "Depi49",
+        "src": "sprites/dollmaker2/Depi49.gif",
+        "w": 26,
+        "h": 42,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi56",
+        "cat": "heads",
+        "name": "Depi56",
+        "src": "sprites/dollmaker2/Depi56.gif",
+        "w": 25,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi58",
+        "cat": "heads",
+        "name": "Depi58",
+        "src": "sprites/dollmaker2/Depi58.gif",
+        "w": 31,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi59",
+        "cat": "heads",
+        "name": "Depi59",
+        "src": "sprites/dollmaker2/Depi59.gif",
+        "w": 31,
+        "h": 32,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi67",
+        "cat": "heads",
+        "name": "Depi67",
+        "src": "sprites/dollmaker2/Depi67.gif",
+        "w": 34,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi72",
+        "cat": "heads",
+        "name": "Depi72",
+        "src": "sprites/dollmaker2/Depi72.gif",
+        "w": 31,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi79",
+        "cat": "heads",
+        "name": "Depi79",
+        "src": "sprites/dollmaker2/Depi79.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi81",
+        "cat": "heads",
+        "name": "Depi81",
+        "src": "sprites/dollmaker2/Depi81.gif",
+        "w": 32,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi88",
+        "cat": "heads",
+        "name": "Depi88",
+        "src": "sprites/dollmaker2/Depi88.gif",
+        "w": 30,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi89",
+        "cat": "heads",
+        "name": "Depi89",
+        "src": "sprites/dollmaker2/Depi89.gif",
+        "w": 28,
+        "h": 42,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi9",
+        "cat": "heads",
+        "name": "Depi9",
+        "src": "sprites/dollmaker2/Depi9.gif",
+        "w": 30,
+        "h": 37,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi93",
+        "cat": "heads",
+        "name": "Depi93",
+        "src": "sprites/dollmaker2/Depi93.gif",
+        "w": 28,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-newheada",
+        "cat": "heads",
+        "name": "NewHeadA",
+        "src": "sprites/dollmaker2/NewHeadA.gif",
+        "w": 27,
+        "h": 32,
         "dispScale": 2
       }
     ],
@@ -1748,6 +2468,474 @@
         "w": 16,
         "h": 20,
         "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-ak1",
+        "cat": "tops",
+        "name": "AK1",
+        "src": "sprites/dollmaker2/AK1.gif",
+        "w": 28,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box11",
+        "cat": "tops",
+        "name": "Box11",
+        "src": "sprites/dollmaker2/Box11.gif",
+        "w": 29,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box13",
+        "cat": "tops",
+        "name": "Box13",
+        "src": "sprites/dollmaker2/Box13.gif",
+        "w": 23,
+        "h": 32,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac13",
+        "cat": "tops",
+        "name": "Cac13",
+        "src": "sprites/dollmaker2/Cac13.gif",
+        "w": 44,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac16",
+        "cat": "tops",
+        "name": "Cac16",
+        "src": "sprites/dollmaker2/Cac16.gif",
+        "w": 31,
+        "h": 43,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac20",
+        "cat": "tops",
+        "name": "Cac20",
+        "src": "sprites/dollmaker2/Cac20.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac28",
+        "cat": "tops",
+        "name": "Cac28",
+        "src": "sprites/dollmaker2/Cac28.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac31",
+        "cat": "tops",
+        "name": "Cac31",
+        "src": "sprites/dollmaker2/Cac31.gif",
+        "w": 35,
+        "h": 68,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac4",
+        "cat": "tops",
+        "name": "Cac4",
+        "src": "sprites/dollmaker2/Cac4.gif",
+        "w": 30,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac40",
+        "cat": "tops",
+        "name": "Cac40",
+        "src": "sprites/dollmaker2/Cac40.gif",
+        "w": 30,
+        "h": 43,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac42",
+        "cat": "tops",
+        "name": "Cac42",
+        "src": "sprites/dollmaker2/Cac42.gif",
+        "w": 27,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac44",
+        "cat": "tops",
+        "name": "Cac44",
+        "src": "sprites/dollmaker2/Cac44.gif",
+        "w": 30,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac49",
+        "cat": "tops",
+        "name": "Cac49",
+        "src": "sprites/dollmaker2/Cac49.gif",
+        "w": 44,
+        "h": 95,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac50",
+        "cat": "tops",
+        "name": "Cac50",
+        "src": "sprites/dollmaker2/Cac50.gif",
+        "w": 42,
+        "h": 102,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon2",
+        "cat": "tops",
+        "name": "Cayon2",
+        "src": "sprites/dollmaker2/Cayon2.gif",
+        "w": 29,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon26",
+        "cat": "tops",
+        "name": "Cayon26",
+        "src": "sprites/dollmaker2/Cayon26.gif",
+        "w": 25,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon27",
+        "cat": "tops",
+        "name": "Cayon27",
+        "src": "sprites/dollmaker2/Cayon27.gif",
+        "w": 29,
+        "h": 39,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon28",
+        "cat": "tops",
+        "name": "Cayon28",
+        "src": "sprites/dollmaker2/Cayon28.gif",
+        "w": 28,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon32",
+        "cat": "tops",
+        "name": "Cayon32",
+        "src": "sprites/dollmaker2/Cayon32.gif",
+        "w": 29,
+        "h": 43,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon34",
+        "cat": "tops",
+        "name": "Cayon34",
+        "src": "sprites/dollmaker2/Cayon34.gif",
+        "w": 30,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-central11",
+        "cat": "tops",
+        "name": "Central11",
+        "src": "sprites/dollmaker2/Central11.gif",
+        "w": 22,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-central12",
+        "cat": "tops",
+        "name": "Central12",
+        "src": "sprites/dollmaker2/Central12.gif",
+        "w": 42,
+        "h": 43,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi1",
+        "cat": "tops",
+        "name": "Chi1",
+        "src": "sprites/dollmaker2/Chi1.gif",
+        "w": 24,
+        "h": 34,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi10",
+        "cat": "tops",
+        "name": "Chi10",
+        "src": "sprites/dollmaker2/Chi10.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi13",
+        "cat": "tops",
+        "name": "Chi13",
+        "src": "sprites/dollmaker2/Chi13.gif",
+        "w": 31,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi14",
+        "cat": "tops",
+        "name": "Chi14",
+        "src": "sprites/dollmaker2/Chi14.gif",
+        "w": 29,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi29",
+        "cat": "tops",
+        "name": "Chi29",
+        "src": "sprites/dollmaker2/Chi29.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi37",
+        "cat": "tops",
+        "name": "Chi37",
+        "src": "sprites/dollmaker2/Chi37.gif",
+        "w": 34,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi50",
+        "cat": "tops",
+        "name": "Chi50",
+        "src": "sprites/dollmaker2/Chi50.gif",
+        "w": 23,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi7",
+        "cat": "tops",
+        "name": "Chi7",
+        "src": "sprites/dollmaker2/Chi7.gif",
+        "w": 28,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia15",
+        "cat": "tops",
+        "name": "Delia15",
+        "src": "sprites/dollmaker2/Delia15.gif",
+        "w": 29,
+        "h": 15,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia18",
+        "cat": "tops",
+        "name": "Delia18",
+        "src": "sprites/dollmaker2/Delia18.gif",
+        "w": 23,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia32",
+        "cat": "tops",
+        "name": "Delia32",
+        "src": "sprites/dollmaker2/Delia32.gif",
+        "w": 27,
+        "h": 30,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia33",
+        "cat": "tops",
+        "name": "Delia33",
+        "src": "sprites/dollmaker2/Delia33.gif",
+        "w": 28,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi100",
+        "cat": "tops",
+        "name": "Depi100",
+        "src": "sprites/dollmaker2/Depi100.gif",
+        "w": 30,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi16",
+        "cat": "tops",
+        "name": "Depi16",
+        "src": "sprites/dollmaker2/Depi16.gif",
+        "w": 29,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi17",
+        "cat": "tops",
+        "name": "Depi17",
+        "src": "sprites/dollmaker2/Depi17.gif",
+        "w": 29,
+        "h": 29,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi29",
+        "cat": "tops",
+        "name": "Depi29",
+        "src": "sprites/dollmaker2/Depi29.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi33",
+        "cat": "tops",
+        "name": "Depi33",
+        "src": "sprites/dollmaker2/Depi33.gif",
+        "w": 28,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi39",
+        "cat": "tops",
+        "name": "Depi39",
+        "src": "sprites/dollmaker2/Depi39.gif",
+        "w": 24,
+        "h": 34,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi41",
+        "cat": "tops",
+        "name": "Depi41",
+        "src": "sprites/dollmaker2/Depi41.gif",
+        "w": 23,
+        "h": 20,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi43",
+        "cat": "tops",
+        "name": "Depi43",
+        "src": "sprites/dollmaker2/Depi43.gif",
+        "w": 29,
+        "h": 37,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi50",
+        "cat": "tops",
+        "name": "Depi50",
+        "src": "sprites/dollmaker2/Depi50.gif",
+        "w": 26,
+        "h": 32,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi6",
+        "cat": "tops",
+        "name": "Depi6",
+        "src": "sprites/dollmaker2/Depi6.gif",
+        "w": 26,
+        "h": 65,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi60",
+        "cat": "tops",
+        "name": "Depi60",
+        "src": "sprites/dollmaker2/Depi60.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi61",
+        "cat": "tops",
+        "name": "Depi61",
+        "src": "sprites/dollmaker2/Depi61.gif",
+        "w": 23,
+        "h": 15,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi64",
+        "cat": "tops",
+        "name": "Depi64",
+        "src": "sprites/dollmaker2/Depi64.gif",
+        "w": 30,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi66",
+        "cat": "tops",
+        "name": "Depi66",
+        "src": "sprites/dollmaker2/Depi66.gif",
+        "w": 29,
+        "h": 39,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi8",
+        "cat": "tops",
+        "name": "Depi8",
+        "src": "sprites/dollmaker2/Depi8.gif",
+        "w": 31,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi83",
+        "cat": "tops",
+        "name": "Depi83",
+        "src": "sprites/dollmaker2/Depi83.gif",
+        "w": 29,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi87",
+        "cat": "tops",
+        "name": "Depi87",
+        "src": "sprites/dollmaker2/Depi87.gif",
+        "w": 31,
+        "h": 103,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi92",
+        "cat": "tops",
+        "name": "Depi92",
+        "src": "sprites/dollmaker2/Depi92.gif",
+        "w": 35,
+        "h": 101,
+        "dispScale": 2
       }
     ],
     "bottoms": [
@@ -2128,6 +3316,456 @@
         "w": 37,
         "h": 69,
         "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-ak2",
+        "cat": "bottoms",
+        "name": "AK2",
+        "src": "sprites/dollmaker2/AK2.gif",
+        "w": 35,
+        "h": 67,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box12",
+        "cat": "bottoms",
+        "name": "Box12",
+        "src": "sprites/dollmaker2/Box12.gif",
+        "w": 44,
+        "h": 69,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac1",
+        "cat": "bottoms",
+        "name": "Cac1",
+        "src": "sprites/dollmaker2/Cac1.gif",
+        "w": 44,
+        "h": 62,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac19",
+        "cat": "bottoms",
+        "name": "Cac19",
+        "src": "sprites/dollmaker2/Cac19.gif",
+        "w": 23,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac2",
+        "cat": "bottoms",
+        "name": "Cac2",
+        "src": "sprites/dollmaker2/Cac2.gif",
+        "w": 44,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac3",
+        "cat": "bottoms",
+        "name": "Cac3",
+        "src": "sprites/dollmaker2/Cac3.gif",
+        "w": 37,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac30",
+        "cat": "bottoms",
+        "name": "Cac30",
+        "src": "sprites/dollmaker2/Cac30.gif",
+        "w": 42,
+        "h": 69,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac33",
+        "cat": "bottoms",
+        "name": "Cac33",
+        "src": "sprites/dollmaker2/Cac33.gif",
+        "w": 41,
+        "h": 68,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac34",
+        "cat": "bottoms",
+        "name": "Cac34",
+        "src": "sprites/dollmaker2/Cac34.gif",
+        "w": 28,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac38",
+        "cat": "bottoms",
+        "name": "Cac38",
+        "src": "sprites/dollmaker2/Cac38.gif",
+        "w": 44,
+        "h": 63,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon1",
+        "cat": "bottoms",
+        "name": "Cayon1",
+        "src": "sprites/dollmaker2/Cayon1.gif",
+        "w": 44,
+        "h": 62,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon17",
+        "cat": "bottoms",
+        "name": "Cayon17",
+        "src": "sprites/dollmaker2/Cayon17.gif",
+        "w": 35,
+        "h": 68,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon5",
+        "cat": "bottoms",
+        "name": "Cayon5",
+        "src": "sprites/dollmaker2/Cayon5.gif",
+        "w": 37,
+        "h": 68,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon7",
+        "cat": "bottoms",
+        "name": "Cayon7",
+        "src": "sprites/dollmaker2/Cayon7.gif",
+        "w": 28,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-central16",
+        "cat": "bottoms",
+        "name": "Central16",
+        "src": "sprites/dollmaker2/Central16.gif",
+        "w": 44,
+        "h": 62,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-central17",
+        "cat": "bottoms",
+        "name": "Central17",
+        "src": "sprites/dollmaker2/Central17.gif",
+        "w": 44,
+        "h": 62,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi20",
+        "cat": "bottoms",
+        "name": "Chi20",
+        "src": "sprites/dollmaker2/Chi20.gif",
+        "w": 29,
+        "h": 17,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi31",
+        "cat": "bottoms",
+        "name": "Chi31",
+        "src": "sprites/dollmaker2/Chi31.gif",
+        "w": 39,
+        "h": 39,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi39",
+        "cat": "bottoms",
+        "name": "Chi39",
+        "src": "sprites/dollmaker2/Chi39.gif",
+        "w": 29,
+        "h": 29,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi40",
+        "cat": "bottoms",
+        "name": "Chi40",
+        "src": "sprites/dollmaker2/Chi40.gif",
+        "w": 29,
+        "h": 34,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi44",
+        "cat": "bottoms",
+        "name": "Chi44",
+        "src": "sprites/dollmaker2/Chi44.gif",
+        "w": 26,
+        "h": 24,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi51",
+        "cat": "bottoms",
+        "name": "Chi51",
+        "src": "sprites/dollmaker2/Chi51.gif",
+        "w": 29,
+        "h": 34,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi6",
+        "cat": "bottoms",
+        "name": "Chi6",
+        "src": "sprites/dollmaker2/Chi6.gif",
+        "w": 29,
+        "h": 29,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia12",
+        "cat": "bottoms",
+        "name": "Delia12",
+        "src": "sprites/dollmaker2/Delia12.gif",
+        "w": 44,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia23",
+        "cat": "bottoms",
+        "name": "delia23",
+        "src": "sprites/dollmaker2/delia23.gif",
+        "w": 26,
+        "h": 27,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia3",
+        "cat": "bottoms",
+        "name": "Delia3",
+        "src": "sprites/dollmaker2/Delia3.gif",
+        "w": 45,
+        "h": 68,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia37",
+        "cat": "bottoms",
+        "name": "Delia37",
+        "src": "sprites/dollmaker2/Delia37.gif",
+        "w": 23,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia40",
+        "cat": "bottoms",
+        "name": "Delia40",
+        "src": "sprites/dollmaker2/Delia40.gif",
+        "w": 23,
+        "h": 20,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia5",
+        "cat": "bottoms",
+        "name": "Delia5",
+        "src": "sprites/dollmaker2/Delia5.gif",
+        "w": 36,
+        "h": 32,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia6",
+        "cat": "bottoms",
+        "name": "Delia6",
+        "src": "sprites/dollmaker2/Delia6.gif",
+        "w": 31,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi1",
+        "cat": "bottoms",
+        "name": "Depi1",
+        "src": "sprites/dollmaker2/Depi1.gif",
+        "w": 29,
+        "h": 24,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi27",
+        "cat": "bottoms",
+        "name": "Depi27",
+        "src": "sprites/dollmaker2/Depi27.gif",
+        "w": 44,
+        "h": 65,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi34",
+        "cat": "bottoms",
+        "name": "Depi34",
+        "src": "sprites/dollmaker2/Depi34.gif",
+        "w": 29,
+        "h": 27,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi37",
+        "cat": "bottoms",
+        "name": "Depi37",
+        "src": "sprites/dollmaker2/Depi37.gif",
+        "w": 37,
+        "h": 68,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi44",
+        "cat": "bottoms",
+        "name": "depi44",
+        "src": "sprites/dollmaker2/depi44.gif",
+        "w": 32,
+        "h": 38,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi46",
+        "cat": "bottoms",
+        "name": "Depi46",
+        "src": "sprites/dollmaker2/Depi46.gif",
+        "w": 29,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi54",
+        "cat": "bottoms",
+        "name": "Depi54",
+        "src": "sprites/dollmaker2/Depi54.gif",
+        "w": 37,
+        "h": 69,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi55",
+        "cat": "bottoms",
+        "name": "Depi55",
+        "src": "sprites/dollmaker2/Depi55.gif",
+        "w": 23,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi63",
+        "cat": "bottoms",
+        "name": "Depi63",
+        "src": "sprites/dollmaker2/Depi63.gif",
+        "w": 42,
+        "h": 69,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi68",
+        "cat": "bottoms",
+        "name": "Depi68",
+        "src": "sprites/dollmaker2/Depi68.gif",
+        "w": 28,
+        "h": 68,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi69",
+        "cat": "bottoms",
+        "name": "Depi69",
+        "src": "sprites/dollmaker2/Depi69.gif",
+        "w": 30,
+        "h": 34,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi7",
+        "cat": "bottoms",
+        "name": "Depi7",
+        "src": "sprites/dollmaker2/Depi7.gif",
+        "w": 23,
+        "h": 28,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi70",
+        "cat": "bottoms",
+        "name": "Depi70",
+        "src": "sprites/dollmaker2/Depi70.gif",
+        "w": 28,
+        "h": 69,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi73",
+        "cat": "bottoms",
+        "name": "Depi73",
+        "src": "sprites/dollmaker2/Depi73.gif",
+        "w": 27,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi74",
+        "cat": "bottoms",
+        "name": "Depi74",
+        "src": "sprites/dollmaker2/Depi74.gif",
+        "w": 36,
+        "h": 71,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi76",
+        "cat": "bottoms",
+        "name": "Depi76",
+        "src": "sprites/dollmaker2/Depi76.gif",
+        "w": 44,
+        "h": 63,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi78",
+        "cat": "bottoms",
+        "name": "Depi78",
+        "src": "sprites/dollmaker2/Depi78.gif",
+        "w": 43,
+        "h": 44,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi80",
+        "cat": "bottoms",
+        "name": "Depi80",
+        "src": "sprites/dollmaker2/Depi80.gif",
+        "w": 44,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi84",
+        "cat": "bottoms",
+        "name": "Depi84",
+        "src": "sprites/dollmaker2/Depi84.gif",
+        "w": 23,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-surfi30",
+        "cat": "bottoms",
+        "name": "Surfi30",
+        "src": "sprites/dollmaker2/Surfi30.gif",
+        "w": 35,
+        "h": 37,
+        "dispScale": 2
       }
     ],
     "shoes": [
@@ -2490,237 +4128,10 @@
         "w": 34,
         "h": 12,
         "dispScale": 2
-      }
-    ],
-    "props": [
-      {
-        "id": "rec-dm2-ak1",
-        "cat": "props",
-        "name": "AK1",
-        "src": "sprites/dollmaker2/AK1.gif",
-        "w": 28,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-ak2",
-        "cat": "props",
-        "name": "AK2",
-        "src": "sprites/dollmaker2/AK2.gif",
-        "w": 35,
-        "h": 67,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-ak3",
-        "cat": "props",
-        "name": "AK3",
-        "src": "sprites/dollmaker2/AK3.gif",
-        "w": 79,
-        "h": 59,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-ak4",
-        "cat": "props",
-        "name": "AK4",
-        "src": "sprites/dollmaker2/AK4.gif",
-        "w": 79,
-        "h": 30,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-ak6",
-        "cat": "props",
-        "name": "AK6",
-        "src": "sprites/dollmaker2/AK6.gif",
-        "w": 96,
-        "h": 81,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-ak7",
-        "cat": "props",
-        "name": "AK7",
-        "src": "sprites/dollmaker2/AK7.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box10",
-        "cat": "props",
-        "name": "Box10",
-        "src": "sprites/dollmaker2/Box10.gif",
-        "w": 34,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box11",
-        "cat": "props",
-        "name": "Box11",
-        "src": "sprites/dollmaker2/Box11.gif",
-        "w": 29,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box12",
-        "cat": "props",
-        "name": "Box12",
-        "src": "sprites/dollmaker2/Box12.gif",
-        "w": 44,
-        "h": 69,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box13",
-        "cat": "props",
-        "name": "Box13",
-        "src": "sprites/dollmaker2/Box13.gif",
-        "w": 23,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box14",
-        "cat": "props",
-        "name": "Box14",
-        "src": "sprites/dollmaker2/Box14.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box16",
-        "cat": "props",
-        "name": "Box16",
-        "src": "sprites/dollmaker2/Box16.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box30",
-        "cat": "props",
-        "name": "Box30",
-        "src": "sprites/dollmaker2/Box30.gif",
-        "w": 91,
-        "h": 89,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box31",
-        "cat": "props",
-        "name": "Box31",
-        "src": "sprites/dollmaker2/Box31.gif",
-        "w": 77,
-        "h": 43,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box32",
-        "cat": "props",
-        "name": "Box32",
-        "src": "sprites/dollmaker2/Box32.gif",
-        "w": 100,
-        "h": 43,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box33",
-        "cat": "props",
-        "name": "Box33",
-        "src": "sprites/dollmaker2/Box33.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-box34",
-        "cat": "props",
-        "name": "Box34",
-        "src": "sprites/dollmaker2/Box34.gif",
-        "w": 32,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-burg11",
-        "cat": "props",
-        "name": "Burg11",
-        "src": "sprites/dollmaker2/Burg11.gif",
-        "w": 91,
-        "h": 85,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac1",
-        "cat": "props",
-        "name": "Cac1",
-        "src": "sprites/dollmaker2/Cac1.gif",
-        "w": 44,
-        "h": 62,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac10",
-        "cat": "props",
-        "name": "Cac10",
-        "src": "sprites/dollmaker2/Cac10.gif",
-        "w": 84,
-        "h": 62,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac12",
-        "cat": "props",
-        "name": "Cac12",
-        "src": "sprites/dollmaker2/Cac12.gif",
-        "w": 36,
-        "h": 31,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac13",
-        "cat": "props",
-        "name": "Cac13",
-        "src": "sprites/dollmaker2/Cac13.gif",
-        "w": 44,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac14",
-        "cat": "props",
-        "name": "Cac14",
-        "src": "sprites/dollmaker2/Cac14.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac15",
-        "cat": "props",
-        "name": "Cac15",
-        "src": "sprites/dollmaker2/Cac15.gif",
-        "w": 30,
-        "h": 43,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac16",
-        "cat": "props",
-        "name": "Cac16",
-        "src": "sprites/dollmaker2/Cac16.gif",
-        "w": 31,
-        "h": 43,
-        "dispScale": 2
       },
       {
         "id": "rec-dm2-cac17",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Cac17",
         "src": "sprites/dollmaker2/Cac17.gif",
         "w": 34,
@@ -2729,7 +4140,7 @@
       },
       {
         "id": "rec-dm2-cac18",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Cac18",
         "src": "sprites/dollmaker2/Cac18.gif",
         "w": 25,
@@ -2737,233 +4148,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-cac19",
-        "cat": "props",
-        "name": "Cac19",
-        "src": "sprites/dollmaker2/Cac19.gif",
-        "w": 23,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac2",
-        "cat": "props",
-        "name": "Cac2",
-        "src": "sprites/dollmaker2/Cac2.gif",
-        "w": 44,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac20",
-        "cat": "props",
-        "name": "Cac20",
-        "src": "sprites/dollmaker2/Cac20.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac25",
-        "cat": "props",
-        "name": "Cac25",
-        "src": "sprites/dollmaker2/Cac25.gif",
-        "w": 25,
-        "h": 43,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac26",
-        "cat": "props",
-        "name": "Cac26",
-        "src": "sprites/dollmaker2/Cac26.gif",
-        "w": 33,
-        "h": 31,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac27",
-        "cat": "props",
-        "name": "Cac27",
-        "src": "sprites/dollmaker2/Cac27.gif",
-        "w": 27,
-        "h": 6,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac28",
-        "cat": "props",
-        "name": "Cac28",
-        "src": "sprites/dollmaker2/Cac28.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac29",
-        "cat": "props",
-        "name": "Cac29",
-        "src": "sprites/dollmaker2/Cac29.gif",
-        "w": 16,
-        "h": 31,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac3",
-        "cat": "props",
-        "name": "Cac3",
-        "src": "sprites/dollmaker2/Cac3.gif",
-        "w": 37,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac30",
-        "cat": "props",
-        "name": "Cac30",
-        "src": "sprites/dollmaker2/Cac30.gif",
-        "w": 42,
-        "h": 69,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac31",
-        "cat": "props",
-        "name": "Cac31",
-        "src": "sprites/dollmaker2/Cac31.gif",
-        "w": 35,
-        "h": 68,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac32",
-        "cat": "props",
-        "name": "Cac32",
-        "src": "sprites/dollmaker2/Cac32.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac33",
-        "cat": "props",
-        "name": "Cac33",
-        "src": "sprites/dollmaker2/Cac33.gif",
-        "w": 41,
-        "h": 68,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac34",
-        "cat": "props",
-        "name": "Cac34",
-        "src": "sprites/dollmaker2/Cac34.gif",
-        "w": 28,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac35",
-        "cat": "props",
-        "name": "Cac35",
-        "src": "sprites/dollmaker2/Cac35.gif",
-        "w": 31,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac38",
-        "cat": "props",
-        "name": "Cac38",
-        "src": "sprites/dollmaker2/Cac38.gif",
-        "w": 44,
-        "h": 63,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac4",
-        "cat": "props",
-        "name": "Cac4",
-        "src": "sprites/dollmaker2/Cac4.gif",
-        "w": 30,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac40",
-        "cat": "props",
-        "name": "Cac40",
-        "src": "sprites/dollmaker2/Cac40.gif",
-        "w": 30,
-        "h": 43,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac42",
-        "cat": "props",
-        "name": "Cac42",
-        "src": "sprites/dollmaker2/Cac42.gif",
-        "w": 27,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac43",
-        "cat": "props",
-        "name": "Cac43",
-        "src": "sprites/dollmaker2/Cac43.gif",
-        "w": 28,
-        "h": 28,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac44",
-        "cat": "props",
-        "name": "Cac44",
-        "src": "sprites/dollmaker2/Cac44.gif",
-        "w": 30,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac45",
-        "cat": "props",
-        "name": "Cac45",
-        "src": "sprites/dollmaker2/Cac45.gif",
-        "w": 34,
-        "h": 37,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac49",
-        "cat": "props",
-        "name": "Cac49",
-        "src": "sprites/dollmaker2/Cac49.gif",
-        "w": 44,
-        "h": 95,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac50",
-        "cat": "props",
-        "name": "Cac50",
-        "src": "sprites/dollmaker2/Cac50.gif",
-        "w": 42,
-        "h": 102,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac52",
-        "cat": "props",
-        "name": "Cac52",
-        "src": "sprites/dollmaker2/Cac52.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-cac53",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Cac53",
         "src": "sprites/dollmaker2/Cac53.gif",
         "w": 45,
@@ -2971,125 +4157,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-cac6",
-        "cat": "props",
-        "name": "Cac6",
-        "src": "sprites/dollmaker2/Cac6.gif",
-        "w": 29,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac7",
-        "cat": "props",
-        "name": "Cac7",
-        "src": "sprites/dollmaker2/Cac7.gif",
-        "w": 108,
-        "h": 81,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac8",
-        "cat": "props",
-        "name": "Cac8",
-        "src": "sprites/dollmaker2/Cac8.gif",
-        "w": 105,
-        "h": 86,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cac9",
-        "cat": "props",
-        "name": "Cac9",
-        "src": "sprites/dollmaker2/Cac9.gif",
-        "w": 75,
-        "h": 59,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cacs9",
-        "cat": "props",
-        "name": "Cacs9",
-        "src": "sprites/dollmaker2/Cacs9.gif",
-        "w": 95,
-        "h": 74,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon1",
-        "cat": "props",
-        "name": "Cayon1",
-        "src": "sprites/dollmaker2/Cayon1.gif",
-        "w": 44,
-        "h": 62,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon11",
-        "cat": "props",
-        "name": "Cayon11",
-        "src": "sprites/dollmaker2/Cayon11.gif",
-        "w": 31,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon12",
-        "cat": "props",
-        "name": "Cayon12",
-        "src": "sprites/dollmaker2/Cayon12.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon16",
-        "cat": "props",
-        "name": "Cayon16",
-        "src": "sprites/dollmaker2/Cayon16.gif",
-        "w": 33,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon17",
-        "cat": "props",
-        "name": "Cayon17",
-        "src": "sprites/dollmaker2/Cayon17.gif",
-        "w": 35,
-        "h": 68,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon18",
-        "cat": "props",
-        "name": "Cayon18",
-        "src": "sprites/dollmaker2/Cayon18.gif",
-        "w": 28,
-        "h": 28,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon19",
-        "cat": "props",
-        "name": "Cayon19",
-        "src": "sprites/dollmaker2/Cayon19.gif",
-        "w": 30,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon2",
-        "cat": "props",
-        "name": "Cayon2",
-        "src": "sprites/dollmaker2/Cayon2.gif",
-        "w": 29,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-cayon20",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Cayon20",
         "src": "sprites/dollmaker2/Cayon20.gif",
         "w": 27,
@@ -3098,7 +4167,7 @@
       },
       {
         "id": "rec-dm2-cayon23",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Cayon23",
         "src": "sprites/dollmaker2/Cayon23.gif",
         "w": 31,
@@ -3106,170 +4175,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-cayon24",
-        "cat": "props",
-        "name": "Cayon24",
-        "src": "sprites/dollmaker2/Cayon24.gif",
-        "w": 27,
-        "h": 42,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon25",
-        "cat": "props",
-        "name": "Cayon25",
-        "src": "sprites/dollmaker2/Cayon25.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon26",
-        "cat": "props",
-        "name": "Cayon26",
-        "src": "sprites/dollmaker2/Cayon26.gif",
-        "w": 25,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon27",
-        "cat": "props",
-        "name": "Cayon27",
-        "src": "sprites/dollmaker2/Cayon27.gif",
-        "w": 29,
-        "h": 39,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon28",
-        "cat": "props",
-        "name": "Cayon28",
-        "src": "sprites/dollmaker2/Cayon28.gif",
-        "w": 28,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon29",
-        "cat": "props",
-        "name": "Cayon29",
-        "src": "sprites/dollmaker2/Cayon29.gif",
-        "w": 32,
-        "h": 31,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon3",
-        "cat": "props",
-        "name": "Cayon3",
-        "src": "sprites/dollmaker2/Cayon3.gif",
-        "w": 22,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon30",
-        "cat": "props",
-        "name": "Cayon30",
-        "src": "sprites/dollmaker2/Cayon30.gif",
-        "w": 31,
-        "h": 33,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon31",
-        "cat": "props",
-        "name": "Cayon31",
-        "src": "sprites/dollmaker2/Cayon31.gif",
-        "w": 31,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon32",
-        "cat": "props",
-        "name": "Cayon32",
-        "src": "sprites/dollmaker2/Cayon32.gif",
-        "w": 29,
-        "h": 43,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon33",
-        "cat": "props",
-        "name": "Cayon33",
-        "src": "sprites/dollmaker2/Cayon33.gif",
-        "w": 35,
-        "h": 15,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon34",
-        "cat": "props",
-        "name": "Cayon34",
-        "src": "sprites/dollmaker2/Cayon34.gif",
-        "w": 30,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon36",
-        "cat": "props",
-        "name": "Cayon36",
-        "src": "sprites/dollmaker2/Cayon36.gif",
-        "w": 35,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon37",
-        "cat": "props",
-        "name": "Cayon37",
-        "src": "sprites/dollmaker2/Cayon37.gif",
-        "w": 28,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon38",
-        "cat": "props",
-        "name": "Cayon38",
-        "src": "sprites/dollmaker2/Cayon38.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon4",
-        "cat": "props",
-        "name": "Cayon4",
-        "src": "sprites/dollmaker2/Cayon4.gif",
-        "w": 28,
-        "h": 30,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon5",
-        "cat": "props",
-        "name": "Cayon5",
-        "src": "sprites/dollmaker2/Cayon5.gif",
-        "w": 37,
-        "h": 68,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-cayon7",
-        "cat": "props",
-        "name": "Cayon7",
-        "src": "sprites/dollmaker2/Cayon7.gif",
-        "w": 28,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-cayon9",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Cayon9",
         "src": "sprites/dollmaker2/Cayon9.gif",
         "w": 41,
@@ -3277,143 +4184,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-central11",
-        "cat": "props",
-        "name": "Central11",
-        "src": "sprites/dollmaker2/Central11.gif",
-        "w": 22,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-central12",
-        "cat": "props",
-        "name": "Central12",
-        "src": "sprites/dollmaker2/Central12.gif",
-        "w": 42,
-        "h": 43,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-central16",
-        "cat": "props",
-        "name": "Central16",
-        "src": "sprites/dollmaker2/Central16.gif",
-        "w": 44,
-        "h": 62,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-central17",
-        "cat": "props",
-        "name": "Central17",
-        "src": "sprites/dollmaker2/Central17.gif",
-        "w": 44,
-        "h": 62,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi1",
-        "cat": "props",
-        "name": "Chi1",
-        "src": "sprites/dollmaker2/Chi1.gif",
-        "w": 24,
-        "h": 34,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi10",
-        "cat": "props",
-        "name": "Chi10",
-        "src": "sprites/dollmaker2/Chi10.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi13",
-        "cat": "props",
-        "name": "Chi13",
-        "src": "sprites/dollmaker2/Chi13.gif",
-        "w": 31,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi14",
-        "cat": "props",
-        "name": "Chi14",
-        "src": "sprites/dollmaker2/Chi14.gif",
-        "w": 29,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi15",
-        "cat": "props",
-        "name": "Chi15",
-        "src": "sprites/dollmaker2/Chi15.gif",
-        "w": 28,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi18",
-        "cat": "props",
-        "name": "Chi18",
-        "src": "sprites/dollmaker2/Chi18.gif",
-        "w": 32,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi19",
-        "cat": "props",
-        "name": "Chi19",
-        "src": "sprites/dollmaker2/Chi19.gif",
-        "w": 29,
-        "h": 35,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi2",
-        "cat": "props",
-        "name": "Chi2",
-        "src": "sprites/dollmaker2/Chi2.gif",
-        "w": 21,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi20",
-        "cat": "props",
-        "name": "Chi20",
-        "src": "sprites/dollmaker2/Chi20.gif",
-        "w": 29,
-        "h": 17,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi21",
-        "cat": "props",
-        "name": "Chi21",
-        "src": "sprites/dollmaker2/Chi21.gif",
-        "w": 29,
-        "h": 30,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi22",
-        "cat": "props",
-        "name": "Chi22",
-        "src": "sprites/dollmaker2/Chi22.gif",
-        "w": 33,
-        "h": 31,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-chi23",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Chi23",
         "src": "sprites/dollmaker2/Chi23.gif",
         "w": 41,
@@ -3421,62 +4193,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-chi27",
-        "cat": "props",
-        "name": "Chi27",
-        "src": "sprites/dollmaker2/Chi27.gif",
-        "w": 41,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi28",
-        "cat": "props",
-        "name": "Chi28",
-        "src": "sprites/dollmaker2/Chi28.gif",
-        "w": 37,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi29",
-        "cat": "props",
-        "name": "Chi29",
-        "src": "sprites/dollmaker2/Chi29.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi3",
-        "cat": "props",
-        "name": "Chi3",
-        "src": "sprites/dollmaker2/Chi3.gif",
-        "w": 34,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi30",
-        "cat": "props",
-        "name": "Chi30",
-        "src": "sprites/dollmaker2/Chi30.gif",
-        "w": 32,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi31",
-        "cat": "props",
-        "name": "Chi31",
-        "src": "sprites/dollmaker2/Chi31.gif",
-        "w": 39,
-        "h": 39,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-chi32",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Chi32",
         "src": "sprites/dollmaker2/Chi32.gif",
         "w": 38,
@@ -3485,7 +4203,7 @@
       },
       {
         "id": "rec-dm2-chi33",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Chi33",
         "src": "sprites/dollmaker2/Chi33.gif",
         "w": 37,
@@ -3493,107 +4211,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-chi34",
-        "cat": "props",
-        "name": "Chi34",
-        "src": "sprites/dollmaker2/Chi34.gif",
-        "w": 44,
-        "h": 42,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi35",
-        "cat": "props",
-        "name": "Chi35",
-        "src": "sprites/dollmaker2/Chi35.gif",
-        "w": 31,
-        "h": 31,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi36",
-        "cat": "props",
-        "name": "Chi36",
-        "src": "sprites/dollmaker2/Chi36.gif",
-        "w": 32,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi37",
-        "cat": "props",
-        "name": "Chi37",
-        "src": "sprites/dollmaker2/Chi37.gif",
-        "w": 34,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi38",
-        "cat": "props",
-        "name": "Chi38",
-        "src": "sprites/dollmaker2/Chi38.gif",
-        "w": 41,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi39",
-        "cat": "props",
-        "name": "Chi39",
-        "src": "sprites/dollmaker2/Chi39.gif",
-        "w": 29,
-        "h": 29,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi4",
-        "cat": "props",
-        "name": "Chi4",
-        "src": "sprites/dollmaker2/Chi4.gif",
-        "w": 38,
-        "h": 17,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi40",
-        "cat": "props",
-        "name": "Chi40",
-        "src": "sprites/dollmaker2/Chi40.gif",
-        "w": 29,
-        "h": 34,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi42",
-        "cat": "props",
-        "name": "Chi42",
-        "src": "sprites/dollmaker2/Chi42.gif",
-        "w": 33,
-        "h": 31,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi43",
-        "cat": "props",
-        "name": "Chi43",
-        "src": "sprites/dollmaker2/Chi43.gif",
-        "w": 40,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi44",
-        "cat": "props",
-        "name": "Chi44",
-        "src": "sprites/dollmaker2/Chi44.gif",
-        "w": 26,
-        "h": 24,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-chi45",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Chi45",
         "src": "sprites/dollmaker2/Chi45.gif",
         "w": 38,
@@ -3601,80 +4220,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-chi46",
-        "cat": "props",
-        "name": "Chi46",
-        "src": "sprites/dollmaker2/Chi46.gif",
-        "w": 38,
-        "h": 17,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi48",
-        "cat": "props",
-        "name": "Chi48",
-        "src": "sprites/dollmaker2/Chi48.gif",
-        "w": 29,
-        "h": 16,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi49",
-        "cat": "props",
-        "name": "Chi49",
-        "src": "sprites/dollmaker2/Chi49.gif",
-        "w": 33,
-        "h": 39,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi50",
-        "cat": "props",
-        "name": "Chi50",
-        "src": "sprites/dollmaker2/Chi50.gif",
-        "w": 23,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi51",
-        "cat": "props",
-        "name": "Chi51",
-        "src": "sprites/dollmaker2/Chi51.gif",
-        "w": 29,
-        "h": 34,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi52",
-        "cat": "props",
-        "name": "Chi52",
-        "src": "sprites/dollmaker2/Chi52.gif",
-        "w": 9,
-        "h": 9,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi6",
-        "cat": "props",
-        "name": "Chi6",
-        "src": "sprites/dollmaker2/Chi6.gif",
-        "w": 29,
-        "h": 29,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-chi7",
-        "cat": "props",
-        "name": "Chi7",
-        "src": "sprites/dollmaker2/Chi7.gif",
-        "w": 28,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-delia10",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Delia10",
         "src": "sprites/dollmaker2/Delia10.gif",
         "w": 35,
@@ -3682,71 +4229,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-delia11",
-        "cat": "props",
-        "name": "Delia11",
-        "src": "sprites/dollmaker2/Delia11.gif",
-        "w": 23,
-        "h": 20,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia12",
-        "cat": "props",
-        "name": "Delia12",
-        "src": "sprites/dollmaker2/Delia12.gif",
-        "w": 44,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia13",
-        "cat": "props",
-        "name": "Delia13",
-        "src": "sprites/dollmaker2/Delia13.gif",
-        "w": 34,
-        "h": 30,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia14",
-        "cat": "props",
-        "name": "Delia14",
-        "src": "sprites/dollmaker2/Delia14.gif",
-        "w": 21,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia15",
-        "cat": "props",
-        "name": "Delia15",
-        "src": "sprites/dollmaker2/Delia15.gif",
-        "w": 29,
-        "h": 15,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia18",
-        "cat": "props",
-        "name": "Delia18",
-        "src": "sprites/dollmaker2/Delia18.gif",
-        "w": 23,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia20",
-        "cat": "props",
-        "name": "Delia20",
-        "src": "sprites/dollmaker2/Delia20.gif",
-        "w": 39,
-        "h": 42,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-delia21",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Delia21",
         "src": "sprites/dollmaker2/Delia21.gif",
         "w": 25,
@@ -3754,116 +4238,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-delia23",
-        "cat": "props",
-        "name": "delia23",
-        "src": "sprites/dollmaker2/delia23.gif",
-        "w": 26,
-        "h": 27,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia26",
-        "cat": "props",
-        "name": "Delia26",
-        "src": "sprites/dollmaker2/Delia26.gif",
-        "w": 32,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia27",
-        "cat": "props",
-        "name": "Delia27",
-        "src": "sprites/dollmaker2/Delia27.gif",
-        "w": 29,
-        "h": 37,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia28",
-        "cat": "props",
-        "name": "Delia28",
-        "src": "sprites/dollmaker2/Delia28.gif",
-        "w": 32,
-        "h": 30,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia3",
-        "cat": "props",
-        "name": "Delia3",
-        "src": "sprites/dollmaker2/Delia3.gif",
-        "w": 45,
-        "h": 68,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia32",
-        "cat": "props",
-        "name": "Delia32",
-        "src": "sprites/dollmaker2/Delia32.gif",
-        "w": 27,
-        "h": 30,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia33",
-        "cat": "props",
-        "name": "Delia33",
-        "src": "sprites/dollmaker2/Delia33.gif",
-        "w": 28,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia34",
-        "cat": "props",
-        "name": "Delia34",
-        "src": "sprites/dollmaker2/Delia34.gif",
-        "w": 29,
-        "h": 35,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia37",
-        "cat": "props",
-        "name": "Delia37",
-        "src": "sprites/dollmaker2/Delia37.gif",
-        "w": 23,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia38",
-        "cat": "props",
-        "name": "Delia38",
-        "src": "sprites/dollmaker2/Delia38.gif",
-        "w": 27,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia4",
-        "cat": "props",
-        "name": "Delia4",
-        "src": "sprites/dollmaker2/Delia4.gif",
-        "w": 30,
-        "h": 42,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia40",
-        "cat": "props",
-        "name": "Delia40",
-        "src": "sprites/dollmaker2/Delia40.gif",
-        "w": 23,
-        "h": 20,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-delia42",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Delia42",
         "src": "sprites/dollmaker2/Delia42.gif",
         "w": 25,
@@ -3871,26 +4247,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-delia5",
-        "cat": "props",
-        "name": "Delia5",
-        "src": "sprites/dollmaker2/Delia5.gif",
-        "w": 36,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-delia6",
-        "cat": "props",
-        "name": "Delia6",
-        "src": "sprites/dollmaker2/Delia6.gif",
-        "w": 31,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-delia8",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Delia8",
         "src": "sprites/dollmaker2/Delia8.gif",
         "w": 41,
@@ -3899,7 +4257,7 @@
       },
       {
         "id": "rec-dm2-delia9",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Delia9",
         "src": "sprites/dollmaker2/Delia9.gif",
         "w": 27,
@@ -3907,197 +4265,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-depi1",
-        "cat": "props",
-        "name": "Depi1",
-        "src": "sprites/dollmaker2/Depi1.gif",
-        "w": 29,
-        "h": 24,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi10",
-        "cat": "props",
-        "name": "Depi10",
-        "src": "sprites/dollmaker2/Depi10.gif",
-        "w": 34,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi100",
-        "cat": "props",
-        "name": "Depi100",
-        "src": "sprites/dollmaker2/Depi100.gif",
-        "w": 30,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi101",
-        "cat": "props",
-        "name": "Depi101",
-        "src": "sprites/dollmaker2/Depi101.gif",
-        "w": 29,
-        "h": 16,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi104",
-        "cat": "props",
-        "name": "Depi104",
-        "src": "sprites/dollmaker2/Depi104.gif",
-        "w": 32,
-        "h": 59,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi106",
-        "cat": "props",
-        "name": "Depi106",
-        "src": "sprites/dollmaker2/Depi106.gif",
-        "w": 25,
-        "h": 42,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi107",
-        "cat": "props",
-        "name": "Depi107",
-        "src": "sprites/dollmaker2/Depi107.gif",
-        "w": 26,
-        "h": 43,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi109",
-        "cat": "props",
-        "name": "Depi109",
-        "src": "sprites/dollmaker2/Depi109.gif",
-        "w": 29,
-        "h": 29,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi111",
-        "cat": "props",
-        "name": "Depi111",
-        "src": "sprites/dollmaker2/Depi111.gif",
-        "w": 34,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi112",
-        "cat": "props",
-        "name": "Depi112",
-        "src": "sprites/dollmaker2/Depi112.gif",
-        "w": 33,
-        "h": 36,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi12",
-        "cat": "props",
-        "name": "Depi12",
-        "src": "sprites/dollmaker2/Depi12.gif",
-        "w": 34,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi13",
-        "cat": "props",
-        "name": "Depi13",
-        "src": "sprites/dollmaker2/Depi13.gif",
-        "w": 35,
-        "h": 42,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi15",
-        "cat": "props",
-        "name": "Depi15",
-        "src": "sprites/dollmaker2/Depi15.gif",
-        "w": 31,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi16",
-        "cat": "props",
-        "name": "Depi16",
-        "src": "sprites/dollmaker2/Depi16.gif",
-        "w": 29,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi17",
-        "cat": "props",
-        "name": "Depi17",
-        "src": "sprites/dollmaker2/Depi17.gif",
-        "w": 29,
-        "h": 29,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi2",
-        "cat": "props",
-        "name": "Depi2",
-        "src": "sprites/dollmaker2/Depi2.gif",
-        "w": 30,
-        "h": 39,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi20",
-        "cat": "props",
-        "name": "Depi20",
-        "src": "sprites/dollmaker2/Depi20.gif",
-        "w": 30,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi22",
-        "cat": "props",
-        "name": "Depi22",
-        "src": "sprites/dollmaker2/Depi22.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi23",
-        "cat": "props",
-        "name": "Depi23",
-        "src": "sprites/dollmaker2/Depi23.gif",
-        "w": 34,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi26",
-        "cat": "props",
-        "name": "Depi26",
-        "src": "sprites/dollmaker2/Depi26.gif",
-        "w": 28,
-        "h": 33,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi27",
-        "cat": "props",
-        "name": "Depi27",
-        "src": "sprites/dollmaker2/Depi27.gif",
-        "w": 44,
-        "h": 65,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-depi28",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Depi28",
         "src": "sprites/dollmaker2/Depi28.gif",
         "w": 19,
@@ -4105,116 +4274,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-depi29",
-        "cat": "props",
-        "name": "Depi29",
-        "src": "sprites/dollmaker2/Depi29.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi3",
-        "cat": "props",
-        "name": "Depi3",
-        "src": "sprites/dollmaker2/Depi3.gif",
-        "w": 30,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi30",
-        "cat": "props",
-        "name": "Depi30",
-        "src": "sprites/dollmaker2/Depi30.gif",
-        "w": 25,
-        "h": 42,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi31",
-        "cat": "props",
-        "name": "Depi31",
-        "src": "sprites/dollmaker2/Depi31.gif",
-        "w": 23,
-        "h": 28,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi32",
-        "cat": "props",
-        "name": "Depi32",
-        "src": "sprites/dollmaker2/Depi32.gif",
-        "w": 30,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi33",
-        "cat": "props",
-        "name": "Depi33",
-        "src": "sprites/dollmaker2/Depi33.gif",
-        "w": 28,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi34",
-        "cat": "props",
-        "name": "Depi34",
-        "src": "sprites/dollmaker2/Depi34.gif",
-        "w": 29,
-        "h": 27,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi36",
-        "cat": "props",
-        "name": "Depi36",
-        "src": "sprites/dollmaker2/Depi36.gif",
-        "w": 25,
-        "h": 39,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi37",
-        "cat": "props",
-        "name": "Depi37",
-        "src": "sprites/dollmaker2/Depi37.gif",
-        "w": 37,
-        "h": 68,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi38",
-        "cat": "props",
-        "name": "Depi38",
-        "src": "sprites/dollmaker2/Depi38.gif",
-        "w": 21,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi39",
-        "cat": "props",
-        "name": "Depi39",
-        "src": "sprites/dollmaker2/Depi39.gif",
-        "w": 24,
-        "h": 34,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi4",
-        "cat": "props",
-        "name": "Depi4",
-        "src": "sprites/dollmaker2/Depi4.gif",
-        "w": 24,
-        "h": 12,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-depi40",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Depi40",
         "src": "sprites/dollmaker2/Depi40.gif",
         "w": 26,
@@ -4222,62 +4283,8 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-depi41",
-        "cat": "props",
-        "name": "Depi41",
-        "src": "sprites/dollmaker2/Depi41.gif",
-        "w": 23,
-        "h": 20,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi43",
-        "cat": "props",
-        "name": "Depi43",
-        "src": "sprites/dollmaker2/Depi43.gif",
-        "w": 29,
-        "h": 37,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi44",
-        "cat": "props",
-        "name": "depi44",
-        "src": "sprites/dollmaker2/depi44.gif",
-        "w": 32,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi45",
-        "cat": "props",
-        "name": "Depi45",
-        "src": "sprites/dollmaker2/Depi45.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi46",
-        "cat": "props",
-        "name": "Depi46",
-        "src": "sprites/dollmaker2/Depi46.gif",
-        "w": 29,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi49",
-        "cat": "props",
-        "name": "Depi49",
-        "src": "sprites/dollmaker2/Depi49.gif",
-        "w": 26,
-        "h": 42,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-depi5",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Depi5",
         "src": "sprites/dollmaker2/Depi5.gif",
         "w": 27,
@@ -4285,383 +4292,16 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-depi50",
-        "cat": "props",
-        "name": "Depi50",
-        "src": "sprites/dollmaker2/Depi50.gif",
-        "w": 26,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi54",
-        "cat": "props",
-        "name": "Depi54",
-        "src": "sprites/dollmaker2/Depi54.gif",
-        "w": 37,
-        "h": 69,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi55",
-        "cat": "props",
-        "name": "Depi55",
-        "src": "sprites/dollmaker2/Depi55.gif",
-        "w": 23,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi56",
-        "cat": "props",
-        "name": "Depi56",
-        "src": "sprites/dollmaker2/Depi56.gif",
-        "w": 25,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi58",
-        "cat": "props",
-        "name": "Depi58",
-        "src": "sprites/dollmaker2/Depi58.gif",
-        "w": 31,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi59",
-        "cat": "props",
-        "name": "Depi59",
-        "src": "sprites/dollmaker2/Depi59.gif",
-        "w": 31,
-        "h": 32,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi6",
-        "cat": "props",
-        "name": "Depi6",
-        "src": "sprites/dollmaker2/Depi6.gif",
-        "w": 26,
-        "h": 65,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi60",
-        "cat": "props",
-        "name": "Depi60",
-        "src": "sprites/dollmaker2/Depi60.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi61",
-        "cat": "props",
-        "name": "Depi61",
-        "src": "sprites/dollmaker2/Depi61.gif",
-        "w": 23,
-        "h": 15,
-        "dispScale": 2
-      },
-      {
         "id": "rec-dm2-depi62",
-        "cat": "props",
+        "cat": "shoes",
         "name": "Depi62",
         "src": "sprites/dollmaker2/Depi62.gif",
         "w": 26,
         "h": 41,
         "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi63",
-        "cat": "props",
-        "name": "Depi63",
-        "src": "sprites/dollmaker2/Depi63.gif",
-        "w": 42,
-        "h": 69,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi64",
-        "cat": "props",
-        "name": "Depi64",
-        "src": "sprites/dollmaker2/Depi64.gif",
-        "w": 30,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi65",
-        "cat": "props",
-        "name": "Depi65",
-        "src": "sprites/dollmaker2/Depi65.gif",
-        "w": 28,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi66",
-        "cat": "props",
-        "name": "Depi66",
-        "src": "sprites/dollmaker2/Depi66.gif",
-        "w": 29,
-        "h": 39,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi67",
-        "cat": "props",
-        "name": "Depi67",
-        "src": "sprites/dollmaker2/Depi67.gif",
-        "w": 34,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi68",
-        "cat": "props",
-        "name": "Depi68",
-        "src": "sprites/dollmaker2/Depi68.gif",
-        "w": 28,
-        "h": 68,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi69",
-        "cat": "props",
-        "name": "Depi69",
-        "src": "sprites/dollmaker2/Depi69.gif",
-        "w": 30,
-        "h": 34,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi7",
-        "cat": "props",
-        "name": "Depi7",
-        "src": "sprites/dollmaker2/Depi7.gif",
-        "w": 23,
-        "h": 28,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi70",
-        "cat": "props",
-        "name": "Depi70",
-        "src": "sprites/dollmaker2/Depi70.gif",
-        "w": 28,
-        "h": 69,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi71",
-        "cat": "props",
-        "name": "Depi71",
-        "src": "sprites/dollmaker2/Depi71.gif",
-        "w": 9,
-        "h": 12,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi72",
-        "cat": "props",
-        "name": "Depi72",
-        "src": "sprites/dollmaker2/Depi72.gif",
-        "w": 31,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi73",
-        "cat": "props",
-        "name": "Depi73",
-        "src": "sprites/dollmaker2/Depi73.gif",
-        "w": 27,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi74",
-        "cat": "props",
-        "name": "Depi74",
-        "src": "sprites/dollmaker2/Depi74.gif",
-        "w": 36,
-        "h": 71,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi76",
-        "cat": "props",
-        "name": "Depi76",
-        "src": "sprites/dollmaker2/Depi76.gif",
-        "w": 44,
-        "h": 63,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi78",
-        "cat": "props",
-        "name": "Depi78",
-        "src": "sprites/dollmaker2/Depi78.gif",
-        "w": 43,
-        "h": 44,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi79",
-        "cat": "props",
-        "name": "Depi79",
-        "src": "sprites/dollmaker2/Depi79.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi8",
-        "cat": "props",
-        "name": "Depi8",
-        "src": "sprites/dollmaker2/Depi8.gif",
-        "w": 31,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi80",
-        "cat": "props",
-        "name": "Depi80",
-        "src": "sprites/dollmaker2/Depi80.gif",
-        "w": 44,
-        "h": 70,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi81",
-        "cat": "props",
-        "name": "Depi81",
-        "src": "sprites/dollmaker2/Depi81.gif",
-        "w": 32,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi82",
-        "cat": "props",
-        "name": "Depi82",
-        "src": "sprites/dollmaker2/Depi82.gif",
-        "w": 29,
-        "h": 39,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi83",
-        "cat": "props",
-        "name": "Depi83",
-        "src": "sprites/dollmaker2/Depi83.gif",
-        "w": 29,
-        "h": 38,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi84",
-        "cat": "props",
-        "name": "Depi84",
-        "src": "sprites/dollmaker2/Depi84.gif",
-        "w": 23,
-        "h": 26,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi85",
-        "cat": "props",
-        "name": "Depi85",
-        "src": "sprites/dollmaker2/Depi85.gif",
-        "w": 30,
-        "h": 40,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi86",
-        "cat": "props",
-        "name": "Depi86",
-        "src": "sprites/dollmaker2/Depi86.gif",
-        "w": 85,
-        "h": 59,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi87",
-        "cat": "props",
-        "name": "Depi87",
-        "src": "sprites/dollmaker2/Depi87.gif",
-        "w": 31,
-        "h": 103,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi88",
-        "cat": "props",
-        "name": "Depi88",
-        "src": "sprites/dollmaker2/Depi88.gif",
-        "w": 30,
-        "h": 41,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi89",
-        "cat": "props",
-        "name": "Depi89",
-        "src": "sprites/dollmaker2/Depi89.gif",
-        "w": 28,
-        "h": 42,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi9",
-        "cat": "props",
-        "name": "Depi9",
-        "src": "sprites/dollmaker2/Depi9.gif",
-        "w": 30,
-        "h": 37,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi90",
-        "cat": "props",
-        "name": "Depi90",
-        "src": "sprites/dollmaker2/Depi90.gif",
-        "w": 28,
-        "h": 16,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi91",
-        "cat": "props",
-        "name": "Depi91",
-        "src": "sprites/dollmaker2/Depi91.gif",
-        "w": 91,
-        "h": 89,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi92",
-        "cat": "props",
-        "name": "Depi92",
-        "src": "sprites/dollmaker2/Depi92.gif",
-        "w": 35,
-        "h": 101,
-        "dispScale": 2
-      },
-      {
-        "id": "rec-dm2-depi93",
-        "cat": "props",
-        "name": "Depi93",
-        "src": "sprites/dollmaker2/Depi93.gif",
-        "w": 28,
-        "h": 44,
-        "dispScale": 2
-      },
+      }
+    ],
+    "props": [
       {
         "id": "rec-blossom-ma",
         "cat": "props",
@@ -5023,21 +4663,381 @@
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-newheada",
+        "id": "rec-dm2-ak3",
         "cat": "props",
-        "name": "NewHeadA",
-        "src": "sprites/dollmaker2/NewHeadA.gif",
+        "name": "AK3",
+        "src": "sprites/dollmaker2/AK3.gif",
+        "w": 79,
+        "h": 59,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-ak4",
+        "cat": "props",
+        "name": "AK4",
+        "src": "sprites/dollmaker2/AK4.gif",
+        "w": 79,
+        "h": 30,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-ak6",
+        "cat": "props",
+        "name": "AK6",
+        "src": "sprites/dollmaker2/AK6.gif",
+        "w": 96,
+        "h": 81,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box30",
+        "cat": "props",
+        "name": "Box30",
+        "src": "sprites/dollmaker2/Box30.gif",
+        "w": 91,
+        "h": 89,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box31",
+        "cat": "props",
+        "name": "Box31",
+        "src": "sprites/dollmaker2/Box31.gif",
+        "w": 77,
+        "h": 43,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-box32",
+        "cat": "props",
+        "name": "Box32",
+        "src": "sprites/dollmaker2/Box32.gif",
+        "w": 100,
+        "h": 43,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-burg11",
+        "cat": "props",
+        "name": "Burg11",
+        "src": "sprites/dollmaker2/Burg11.gif",
+        "w": 91,
+        "h": 85,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac10",
+        "cat": "props",
+        "name": "Cac10",
+        "src": "sprites/dollmaker2/Cac10.gif",
+        "w": 84,
+        "h": 62,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac27",
+        "cat": "props",
+        "name": "Cac27",
+        "src": "sprites/dollmaker2/Cac27.gif",
         "w": 27,
+        "h": 6,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac29",
+        "cat": "props",
+        "name": "Cac29",
+        "src": "sprites/dollmaker2/Cac29.gif",
+        "w": 16,
+        "h": 31,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac7",
+        "cat": "props",
+        "name": "Cac7",
+        "src": "sprites/dollmaker2/Cac7.gif",
+        "w": 108,
+        "h": 81,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac8",
+        "cat": "props",
+        "name": "Cac8",
+        "src": "sprites/dollmaker2/Cac8.gif",
+        "w": 105,
+        "h": 86,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cac9",
+        "cat": "props",
+        "name": "Cac9",
+        "src": "sprites/dollmaker2/Cac9.gif",
+        "w": 75,
+        "h": 59,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cacs9",
+        "cat": "props",
+        "name": "Cacs9",
+        "src": "sprites/dollmaker2/Cacs9.gif",
+        "w": 95,
+        "h": 74,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon18",
+        "cat": "props",
+        "name": "Cayon18",
+        "src": "sprites/dollmaker2/Cayon18.gif",
+        "w": 28,
+        "h": 28,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon33",
+        "cat": "props",
+        "name": "Cayon33",
+        "src": "sprites/dollmaker2/Cayon33.gif",
+        "w": 35,
+        "h": 15,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-cayon37",
+        "cat": "props",
+        "name": "Cayon37",
+        "src": "sprites/dollmaker2/Cayon37.gif",
+        "w": 28,
+        "h": 70,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi2",
+        "cat": "props",
+        "name": "Chi2",
+        "src": "sprites/dollmaker2/Chi2.gif",
+        "w": 21,
+        "h": 26,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi28",
+        "cat": "props",
+        "name": "Chi28",
+        "src": "sprites/dollmaker2/Chi28.gif",
+        "w": 37,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi38",
+        "cat": "props",
+        "name": "Chi38",
+        "src": "sprites/dollmaker2/Chi38.gif",
+        "w": 41,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi4",
+        "cat": "props",
+        "name": "Chi4",
+        "src": "sprites/dollmaker2/Chi4.gif",
+        "w": 38,
+        "h": 17,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi43",
+        "cat": "props",
+        "name": "Chi43",
+        "src": "sprites/dollmaker2/Chi43.gif",
+        "w": 40,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi46",
+        "cat": "props",
+        "name": "Chi46",
+        "src": "sprites/dollmaker2/Chi46.gif",
+        "w": 38,
+        "h": 17,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi48",
+        "cat": "props",
+        "name": "Chi48",
+        "src": "sprites/dollmaker2/Chi48.gif",
+        "w": 29,
+        "h": 16,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-chi52",
+        "cat": "props",
+        "name": "Chi52",
+        "src": "sprites/dollmaker2/Chi52.gif",
+        "w": 9,
+        "h": 9,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia11",
+        "cat": "props",
+        "name": "Delia11",
+        "src": "sprites/dollmaker2/Delia11.gif",
+        "w": 23,
+        "h": 20,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia14",
+        "cat": "props",
+        "name": "Delia14",
+        "src": "sprites/dollmaker2/Delia14.gif",
+        "w": 21,
         "h": 32,
         "dispScale": 2
       },
       {
-        "id": "rec-dm2-surfi30",
+        "id": "rec-dm2-delia20",
         "cat": "props",
-        "name": "Surfi30",
-        "src": "sprites/dollmaker2/Surfi30.gif",
-        "w": 35,
-        "h": 37,
+        "name": "Delia20",
+        "src": "sprites/dollmaker2/Delia20.gif",
+        "w": 39,
+        "h": 42,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-delia34",
+        "cat": "props",
+        "name": "Delia34",
+        "src": "sprites/dollmaker2/Delia34.gif",
+        "w": 29,
+        "h": 35,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi101",
+        "cat": "props",
+        "name": "Depi101",
+        "src": "sprites/dollmaker2/Depi101.gif",
+        "w": 29,
+        "h": 16,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi109",
+        "cat": "props",
+        "name": "Depi109",
+        "src": "sprites/dollmaker2/Depi109.gif",
+        "w": 29,
+        "h": 29,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi3",
+        "cat": "props",
+        "name": "Depi3",
+        "src": "sprites/dollmaker2/Depi3.gif",
+        "w": 30,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi31",
+        "cat": "props",
+        "name": "Depi31",
+        "src": "sprites/dollmaker2/Depi31.gif",
+        "w": 23,
+        "h": 28,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi38",
+        "cat": "props",
+        "name": "Depi38",
+        "src": "sprites/dollmaker2/Depi38.gif",
+        "w": 21,
+        "h": 32,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi4",
+        "cat": "props",
+        "name": "Depi4",
+        "src": "sprites/dollmaker2/Depi4.gif",
+        "w": 24,
+        "h": 12,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi65",
+        "cat": "props",
+        "name": "Depi65",
+        "src": "sprites/dollmaker2/Depi65.gif",
+        "w": 28,
+        "h": 41,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi71",
+        "cat": "props",
+        "name": "Depi71",
+        "src": "sprites/dollmaker2/Depi71.gif",
+        "w": 9,
+        "h": 12,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi82",
+        "cat": "props",
+        "name": "Depi82",
+        "src": "sprites/dollmaker2/Depi82.gif",
+        "w": 29,
+        "h": 39,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi85",
+        "cat": "props",
+        "name": "Depi85",
+        "src": "sprites/dollmaker2/Depi85.gif",
+        "w": 30,
+        "h": 40,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi86",
+        "cat": "props",
+        "name": "Depi86",
+        "src": "sprites/dollmaker2/Depi86.gif",
+        "w": 85,
+        "h": 59,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi90",
+        "cat": "props",
+        "name": "Depi90",
+        "src": "sprites/dollmaker2/Depi90.gif",
+        "w": 28,
+        "h": 16,
+        "dispScale": 2
+      },
+      {
+        "id": "rec-dm2-depi91",
+        "cat": "props",
+        "name": "Depi91",
+        "src": "sprites/dollmaker2/Depi91.gif",
+        "w": 91,
+        "h": 89,
         "dispScale": 2
       }
     ],
