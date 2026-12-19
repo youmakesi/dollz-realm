@@ -2,11 +2,11 @@
    Used by both the GitHub Pages index.html and the one-line Perchance reverse loader. */
 (function () {
   "use strict";
-  var VERSION = "20261218i";
+  var VERSION = "20261219a";
   var PAGES_HOST = "youmakesi.github.io";
   var PAGES_PREFIX = "/dollz-realm/";
   var PAGES_URL = "https://youmakesi.github.io/dollz-realm/";
-  var SLUG = "dollz-realm";
+  var SLUGS = ["dollz-realm", "dollz"];
   var PERCHANCE_HOST = /^([a-z0-9-]+\.)?perchance\.org$/;
   var STYLES = [
     "src/css/dollz.css"
@@ -31,7 +31,7 @@
       where = "pages";
     } else if (PERCHANCE_HOST.test(h)) {
       var slug = p.replace(/^\/+/, "").split("/")[0];
-      ok = (slug === SLUG);
+      ok = (SLUGS.indexOf(slug) !== -1);
       where = "perchance";
     }
     return { ok: ok, where: where };
